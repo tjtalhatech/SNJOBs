@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T02:27:41.171316Z",
+  "updated_at": "2026-11-29T16:44:10.318481Z",
   "count": 1692,
   "jobs": [
     {
@@ -3474,7 +3474,7 @@
       "role_category": "Consultant",
       "is_agency_lead": false,
       "agency_badge": "",
-      "status": "active"
+      "status": "archived"
     },
     {
       "id": "dc97dad20e7f",
@@ -3492,7 +3492,7 @@
       "role_category": "Consultant",
       "is_agency_lead": false,
       "agency_badge": "",
-      "status": "active"
+      "status": "archived"
     },
     {
       "id": "810670dc5412",
@@ -3510,7 +3510,7 @@
       "role_category": "Developer",
       "is_agency_lead": false,
       "agency_badge": "",
-      "status": "active"
+      "status": "archived"
     },
     {
       "id": "c63a88200627",
@@ -3528,7 +3528,7 @@
       "role_category": "Developer",
       "is_agency_lead": false,
       "agency_badge": "",
-      "status": "active"
+      "status": "archived"
     },
     {
       "id": "20fb96e1092a",
@@ -3546,7 +3546,7 @@
       "role_category": "Developer",
       "is_agency_lead": false,
       "agency_badge": "",
-      "status": "active"
+      "status": "archived"
     },
     {
       "id": "85b072107029",
@@ -3564,7 +3564,7 @@
       "role_category": "Developer",
       "is_agency_lead": false,
       "agency_badge": "",
-      "status": "active"
+      "status": "archived"
     },
     {
       "id": "f0acc88d4003",
@@ -3582,7 +3582,7 @@
       "role_category": "Platform Owner",
       "is_agency_lead": false,
       "agency_badge": "",
-      "status": "active"
+      "status": "archived"
     },
     {
       "id": "a7c306f6675d",
@@ -3600,7 +3600,7 @@
       "role_category": "Developer",
       "is_agency_lead": true,
       "agency_badge": "C2C / Agency Contract",
-      "status": "active"
+      "status": "archived"
     },
     {
       "id": "934d94196434",
@@ -3618,7 +3618,7 @@
       "role_category": "Developer",
       "is_agency_lead": false,
       "agency_badge": "",
-      "status": "active"
+      "status": "archived"
     },
     {
       "id": "cd30d4dfaa39",
@@ -3636,7 +3636,7 @@
       "role_category": "Platform Owner",
       "is_agency_lead": true,
       "agency_badge": "C2C / Agency Contract",
-      "status": "active"
+      "status": "archived"
     },
     {
       "id": "cbbfc94f2723",
