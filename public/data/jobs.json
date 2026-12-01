@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T20:50:20.375634Z",
+  "updated_at": "2026-12-01T09:13:35.705091Z",
   "count": 1707,
   "jobs": [
     {
@@ -3492,7 +3492,7 @@
       "role_category": "Developer",
       "is_agency_lead": false,
       "agency_badge": "",
-      "status": "active"
+      "status": "archived"
     },
     {
       "id": "ac601bd50545",
@@ -3510,7 +3510,7 @@
       "role_category": "Developer",
       "is_agency_lead": false,
       "agency_badge": "",
-      "status": "active"
+      "status": "archived"
     },
     {
       "id": "f2dc6a8ee1dd",
@@ -3528,7 +3528,7 @@
       "role_category": "Developer",
       "is_agency_lead": false,
       "agency_badge": "",
-      "status": "active"
+      "status": "archived"
     },
     {
       "id": "fe3034f28e06",
@@ -3546,7 +3546,7 @@
       "role_category": "Developer",
       "is_agency_lead": false,
       "agency_badge": "",
-      "status": "active"
+      "status": "archived"
     },
     {
       "id": "a06af9cfe3fa",
@@ -3564,7 +3564,7 @@
       "role_category": "Developer",
       "is_agency_lead": false,
       "agency_badge": "",
-      "status": "active"
+      "status": "archived"
     },
     {
       "id": "f6d6177c16e3",
@@ -3582,7 +3582,7 @@
       "role_category": "Developer",
       "is_agency_lead": false,
       "agency_badge": "",
-      "status": "active"
+      "status": "archived"
     },
     {
       "id": "2b9537b40e93",
@@ -3600,7 +3600,7 @@
       "role_category": "Developer",
       "is_agency_lead": false,
       "agency_badge": "",
-      "status": "active"
+      "status": "archived"
     },
     {
       "id": "8715f52272c0",
@@ -3618,7 +3618,7 @@
       "role_category": "Developer",
       "is_agency_lead": false,
       "agency_badge": "",
-      "status": "active"
+      "status": "archived"
     },
     {
       "id": "d65b6ab8b600",
