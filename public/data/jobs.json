@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T01:43:10.412676Z",
+  "updated_at": "2026-12-08T06:38:10.407959Z",
   "count": 1731,
   "jobs": [
     {
@@ -2808,7 +2808,7 @@
       "role_category": "Developer",
       "is_agency_lead": false,
       "agency_badge": "",
-      "status": "active"
+      "status": "archived"
     },
     {
       "id": "948038ef0c3b",
@@ -2826,7 +2826,7 @@
       "role_category": "Developer",
       "is_agency_lead": false,
       "agency_badge": "",
-      "status": "active"
+      "status": "archived"
     },
     {
       "id": "35d8142c6c0b",
@@ -2844,7 +2844,7 @@
       "role_category": "Developer",
       "is_agency_lead": false,
       "agency_badge": "",
-      "status": "active"
+      "status": "archived"
     },
     {
       "id": "a6b9aa2a00e5",
@@ -2862,7 +2862,7 @@
       "role_category": "Developer",
       "is_agency_lead": false,
       "agency_badge": "",
-      "status": "active"
+      "status": "archived"
     },
     {
       "id": "535c54801111",
