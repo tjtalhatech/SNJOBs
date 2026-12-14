@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T23:29:46.032675Z",
+  "updated_at": "2026-12-14T08:52:41.834785Z",
   "count": 1788,
   "jobs": [
     {
@@ -3132,7 +3132,7 @@
       "role_category": "Administrator",
       "is_agency_lead": false,
       "agency_badge": "",
-      "status": "active"
+      "status": "archived"
     },
     {
       "id": "165aca2cabf8",
@@ -3150,7 +3150,7 @@
       "role_category": "Developer",
       "is_agency_lead": false,
       "agency_badge": "",
-      "status": "active"
+      "status": "archived"
     },
     {
       "id": "2c944de90c08",
@@ -3168,7 +3168,7 @@
       "role_category": "Consultant",
       "is_agency_lead": false,
       "agency_badge": "",
-      "status": "active"
+      "status": "archived"
     },
     {
       "id": "8b16d06628ab",
