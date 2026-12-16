@@ -1,7 +1,97 @@
 {
-  "updated_at": "2026-12-15T14:53:53.968011Z",
-  "count": 1801,
+  "updated_at": "2026-12-16T03:29:06.357690Z",
+  "count": 1814,
   "jobs": [
+    {
+      "id": "db9a42b1e009",
+      "title": "Sr. ServiceNow Developer - Onsite in Washington, DC (Locals only please)",
+      "company": "Largeton Group",
+      "location": "Washington, US",
+      "link": "https://www.linkedin.com/jobs/view/sr-servicenow-developer-onsite-in-washington-dc-locals-only-please-at-largeton-group-4502745243",
+      "source": "JSearch",
+      "posted": "2026-12-15T19:00:00.000Z",
+      "salary": null,
+      "country": "US",
+      "is_remote": false,
+      "description": "Position: Sr. ServiceNow Developer\n\nLocation: Washington, DC (Onsite 5 Days a Week) (Candidates must be ALREADY LIVING in the DMV Area Only)\n\nWorksite: Washington, DC 20002\n\nDuration: 6-12 Months\n\nInterview: Video\n\nJob Description: We are seeking a Senior ServiceNow Developer with 5+ years of hands-on experience in ServiceNow administration, development, and platform enhancements.\n\nKey Responsibilities:\n\n\u2022 Administer, maintain, and enhance the ServiceNow platform.\n\u2022 Configure forms, lists, workflows, flows, notifications, and reports.\n\u2022 Develop and support ServiceNow modules, including ITSM, HRSD, S2P, and ITAM.\n\u2022 Build Service Catalog items and end-to-end workflows using Flow Designer.\n\u2022 Work with Business Rules, Client Scripts, UI Policies, UI Actions, roles, and ACLs.\n\u2022 Develop and maintain integrations with external systems using REST/SOAP APIs.\n\u2022 Gather business requirements and translate them into technical solutions.\n\u2022 Troubleshoot issues and ensure platform stability, security, and upgrade readiness.\n\u2022 Maintain technical documentation and collaborate with business and technical teams.\n\nRequired Skills:\n\n\u2022 5+ years of hands-on ServiceNow administration and development experience.\n\u2022 Strong knowledge of ServiceNow platform configuration and administration.\n\u2022 Proficiency in JavaScript and ServiceNow scripting.\n\u2022 Experience with Business Rules, Client Scripts, UI Policies, UI Actions, and ACLs.\n\u2022 Experience with REST/SOAP API integrations.\n\u2022 Strong understanding of ITSM processes and ITIL principles.\n\nPreferred Qualifications:\n\n\u2022 ServiceNow Certified Application Developer (CAD).\n\u2022 Experience with ITSM, HRSD, S2P, CSM, or SecOps.\n\u2022 Knowledge of Integration Hub and data imports.\n\u2022 Public-sector, K-12, or education-sector experience.\n\nRequired Skills Table:\n\nSkill\n\nRequired /Desired\n\nAmount of Experience\n\nCandidate s Years Of Experience\n\nBachelor's degree in information technology, Computer Science, a related field, or equivalent professional experience.\n\nRequired\n\n15 Years\n\nHands-on ServiceNow administration experience, including ownership or co-ownership of a ServiceNow instance.\n\nRequired\n\n10 Years\n\nStrong foundational knowledge of the ServiceNow platform, including: Forms, lists, tables, and dictionary configuration Business Rules, Client Scripts.\n\nRequired\n\n8 Years\n\nExperience integrating ServiceNow with external systems via REST/SOAP APIs\n\nRequired\n\n8 Years\n\nITIL Foundation certification or equivalent ITSM process knowledge\n\nRequired\n\nProficiency in JavaScript for ServiceNow scripting (business rules, client scripts, UI policies)\n\nRequired\n\n10 Years\n\nKnowledge on UI Policies, and UI Actions Roles and Access Control Lists (ACLs) Update sets and platform administration\n\nRequired\n\n8 Years\n\nServiceNow Certified Application Developer (CAD) preferred\n\nHighly desired\n\nExperience with one or more ServiceNow application areas such as ITSM, HRSD, S2P, CSM, or SecOps\n\nRequired\n\n8 Years\n\nExperience building or supporting system integrations using REST APIs, Integration Hub, and data imports.\n\nRequired\n\n8 Years\n\nExperience working in a public sector, K-12, education, or other highly regulated environment\n\nRequired\n\n8 Years",
+      "category": "Developer",
+      "role_category": "Developer",
+      "is_agency_lead": false,
+      "agency_badge": "",
+      "status": "active"
+    },
+    {
+      "id": "366a1bec1dfd",
+      "title": "Senior ServiceNow Developer",
+      "company": "Govcio LLC",
+      "location": "Arlington, US",
+      "link": "https://careers.govcio.com/careers-home/jobs/13295?lang=en-us",
+      "source": "JSearch",
+      "posted": "2026-12-15T17:00:00.000Z",
+      "salary": null,
+      "country": "US",
+      "is_remote": false,
+      "description": "GovCIO is currently hiring for a Senior ServiceNow Developer with an active Secret clearance to design, develop, and maintain enterprise applications within a FedRAMP High Government Community Cloud (GCC) environment for a federal law enforcement agency. The incumbent must thrive in a fast-paced, customer-focused environment and demonstrate flexibility in technical problem-solving. Core expectations include translating business requirements into functional software, communicating technical concepts clearly to non-technical stakeholders, and conducting live system demonstrations. This position will be located in Arlington, VA and will be a hybrid position.\n\nResponsibilities\n\nKEY DUTIES AND RESPONSIBILITIES\n\u2022 Platform Engineering: Develop and maintain server- and client-side logic using Business Rules, Script Includes, Client Scripts, UI Policies, UI Actions, Access Control Lists (ACLs), and Scheduled Jobs.\n\u2022 Workflow Automation: Design flows, subflows, and custom actions in Flow Designer and Workflow Studio, and migrate legacy Classic Workflows to Flow Designer.\n\u2022 Broad Module Configuration: Configure and extend capabilities across multiple ServiceNow suites, including IT Service Management (ITSM - Incident, Problem, Change, Request, Service Catalog, Knowledge), IT Operations Management (ITOM - Discovery, Service Mapping, Event Management), Strategic Portfolio Management (SPM), Customer Service Management (CSM), HR Service Delivery (HRSD), and Governance, Risk, and Compliance (GRC) / Security Operations (SecOps).\n\u2022 Portal & Custom Apps: Build Service Catalog items, record producers, and Service Portal widgets, as well as scoped custom applications in ServiceNow Studio.\n\u2022 Integrations: Build and maintain inbound and outbound integrations utilizing REST and SOAP APIs, IntegrationHub spokes, and MID Servers.\n\u2022 Stakeholder Engagement & Demos: Collaborate directly with federal customers to gather and refine requirements, adapt development approaches to shifting priorities, and lead live product demonstrations throughout the development lifecycle.\n\nQualifications\n\nREQUIRED QUALIFICATIONS & CERTIFICATIONS\n\u2022 Experience: High School with 10+ years (or commensurate experience); 5+ years of progressive, hands-on ServiceNow development experience.\n\u2022 Federal Experience: Proven ability to work within regulated environments (e.g., FedRAMP High, GCC, DoD IL4/IL5) adhering to strict security and Authority to Operate (ATO) standards.\n\u2022 Technical Skills: Strong proficiency in JavaScript, Glide APIs, HTML5, CSS, AngularJS, and web services.\n\u2022 Required Certifications: ServiceNow Certified System Administrator (CSA), ServiceNow Certified Application Developer (CAD), and at least one Certified Implementation Specialist (CIS) certification (e.g., CIS-ITSM or CIS-Discovery).\n\u2022 Clearance: Active Secret clearance with ability to obtain and hold DEA suitability.\n\nDESIRED SKILLS\n\u2022 Virtual Agent & Generative AI: Experience designing and tuning Virtual Agent topics (NLU/LLM topic discovery) and configuring Now Assist (ServiceNow Otto) skills, AI Search, Now Assist Skill Kit, or AI Agent Studio within GCC boundaries. Familiarity with external federal AI tools (e.g., Azure OpenAI Gov, AWS Bedrock) is a plus.\n\u2022 CMDB & CSDM: Hands-on experience configuring the Configuration Management Database (CMDB), managing Identification and Reconciliation Engine (IRE) rules, and aligning with the Common Service Data Model (CSDM).\n\u2022 Robotic Process Automation (RPA): Experience with ServiceNow RPA Hub (RPA Desktop Design Studio, attended/unattended bots) or third-party RPA platforms integrated with ServiceNow.\n\u2022 Preferred Certifications: ServiceNow Micro-Certifications in Virtual Agent or Now Assist / Generative AI.\n\nPosted Salary Range\n\nUSD $150,000.00 - USD $195,000.00 /Yr.",
+      "category": "Developer",
+      "role_category": "Developer",
+      "is_agency_lead": true,
+      "agency_badge": "C2C / Agency Contract",
+      "status": "active"
+    },
+    {
+      "id": "7f036a51a494",
+      "title": "Sr. ServiceNow Developer with Min 15yrs exp (In Person interview) (ONSITE_only local to DMV Area)",
+      "company": "NextGen Solutions Corporation",
+      "location": "Mt Rainier, US",
+      "link": "https://www.adzuna.com/details/6005146000",
+      "source": "JSearch",
+      "posted": "2026-12-15T00:00:00.000Z",
+      "salary": null,
+      "country": "US",
+      "is_remote": false,
+      "description": "We are looking for a Sr. ServiceNow Developer (Min 15+ yrs Exp) ONSITE (In Person Interview). POSITION DESCRIPTION DIRECT CLIENT Position Number of positions: 2 Length:12 Months+ Work Address: Washington, DC 20002 Immediate interviews (In Person Interview) seeking a full-time ServiceNow Senior Application Developer to support the development, administration, and ongoing enhancement of the district's ServiceNow platform within the Office of Data & Technology. seeking a full-time ServiceNow Senior Application Developer to support the development, administration, and ongoing enhancement of the district's ServiceNow platform within the Office of Data & Technology. This role will play a critical hands-on role in configuring, maintaining, and evolving ServiceNow to support district-wide business processes across multiple modules, including-but not limited to- Source-to-Pay (S2P), Human Resources Service Delivery (HRSD), IT Service Management (ITSM), IT Asset Management (ITAM), and other modules. The ideal candidate brings strong platform fundamentals, experience supporting enterprise workflows, and the ability to partner effectively with non-technical stakeholders across a large public-sector organization. The ServiceNow Application Developer will ensure solutions are scalable, user-centered, secure, and aligned to operational priorities, while supporting continuous improvement of service delivery across central office and school-based teams. Essential Responsibilities The ServiceNow Application Developer will:\n\u2022 Serve as a primary administrator for ServiceNow instance, supporting day-to-day service operations and maintenance.\n\u2022 Configure and maintain ServiceNow applications, including forms, lists, workflows/flows, notifications and reporting.\n\u2022 Support development and enhancement activities across multiple ServiceNow modules, including ITSM, HRSD, S2P, and other modules available.\n\u2022 Design and maintain Service Catalog items and end-to-end workflows using Flow Designer, approvals, task routing, and notifications.\n\u2022 Collaborate with business stakeholders to gather requirements, translate business needs into technical solutions, and recommend platform-aligned approaches.\n\u2022 Coordinate for development, changes and support.\n\u2022 Ensure configurations follow ServiceNow best practices, prioritizing configuration over customization and maintaining upgrade readiness.\n\u2022 Troubleshoot platform issues, resolve defects, and support continuous improvement through analysis and refinement of existing processes.\n\u2022 Develop and maintain technical documentation, including configuration details, process flows, and user guidance.\n\u2022 Partner closely with internal IT teams, vendors, and ServiceNow partners as appropriate.\nMinimum Qualifications\n\u2022 Bachelor's degree in information technology, Computer Science, a related field, or equivalent professional experience.\n\u2022 Five or more years of hands-on ServiceNow administration experience, including\n\u2022 Ownership or co-ownership of a ServiceNow instance.\n\u2022 Strong foundational knowledge of the ServiceNow platform, including:\n\u2022 Forms, lists, tables, and dictionary configuration\n\u2022 Business Rules, Client Scripts, UI Policies, and UI Actions\n\u2022 Roles and Access Control Lists (ACLs)\n\u2022 Update sets and platform administration\n\u2022 Proficiency in JavaScript for ServiceNow scripting (business rules, client scripts, UI policies)\n\u2022 Demonstrated experience integrating ServiceNow with external systems via REST/SOAP APIs\n\u2022 ITIL Foundation certification or equivalent ITSM process knowledge\nPreferred Qualifications\n\u2022 ServiceNow Certified Application Developer (CAD) preferred\n\u2022 Experience with one or more ServiceNow application areas such as ITSM, HRSD, S2P, CSM, or SecOps.\n\u2022 Experience building or supporting system integrations using REST APIs, Integration Hub, and data imports.\n\u2022 Experience working in a public sector, K 12, education, or other highly regulated environment\nRequired/Desired Skills Candidates must have ALL the \"Required\" skills in order to be considered for the position. \"Desired\" or \"Highly Desired\" skills are a PLUS but may NOT be required. Skill Matrix Experience with Business workflow processes\nRequired / Desired\nAmount\nof Experience\nYears of Experience\n\nBachelor's degree in information technology, Computer Science, a related field, or equivalent professional experience.\nRequired\n15\nYears\n\nHands-on ServiceNow administration experience, including ownership or co-ownership of a ServiceNow instance.\nRequired\n10\nYears\n\nStrong foundational knowledge of the ServiceNow platform, including: Forms, lists, tables, and dictionary configuration Business Rules, ClientScripts.\nRequired\n8\nYears\n\nExperience integrating ServiceNow with external systems via REST/SOAP APIs\nRequired\n8\nYears\n\nITIL Foundation certification or equivalent ITSM process knowledge\nRequired\n0\n\nProficiency in JavaScript for ServiceNow scripting(business rules, client scripts, UI policies)\nRequired\n10\nYears\n\nKnowledge on UI Policies, and UIActions Roles and Access Control Lists (ACLs) Update sets and platform administration\nRequired\n8\nYears\n\nServiceNow Certified Application Developer (CAD) preferred\nHighly desired\n0\n\nExperience with one or more ServiceNow application areas such as ITSM, HRSD, S2P, CSM, or SecOps\nRequired\n8\nYears\n\nExperience building or supporting system integrations using REST APIs, Integration Hub, and data imports.\nRequired\n8\nYears\n\nExperience working in a public sector, K 12, education, or other highly regulated environment\nRequired\n8\nYears",
+      "category": "Developer",
+      "role_category": "Developer",
+      "is_agency_lead": true,
+      "agency_badge": "C2C / Agency Contract",
+      "status": "active"
+    },
+    {
+      "id": "64e1cfe24685",
+      "title": "ServiceNow Developer (Local Candidate with Face to Face Interview)",
+      "company": "Metalight Solutions Inc",
+      "location": "US",
+      "link": "https://www.adzuna.com/details/6005272024",
+      "source": "JSearch",
+      "posted": "2026-12-15T00:00:00.000Z",
+      "salary": null,
+      "country": "US",
+      "is_remote": false,
+      "description": "Job Title: ServiceNow Developer\nLocation: Baltimore, Maryland (MD)\nWork Arrangement: Onsite \u2013 5 Days a Week\n\nJob Overview\n\nWe are seeking an experienced ServiceNow Developer to design, develop, implement, and support customized solutions within the ServiceNow platform. The ideal candidate will have strong hands-on experience with ServiceNow development, workflow automation, JavaScript, platform configuration, and system integrations.\n\nThe candidate will work closely with technical leads, business stakeholders, and development teams to understand business requirements, translate user stories into technical solutions, and deliver scalable ServiceNow applications following industry best practices and Agile methodologies.\n\nKey Responsibilities\n\u2022 Design, develop, configure, and implement ServiceNow applications and platform solutions based on business requirements.\n\u2022 Gather, analyze, review, and document technical and functional requirements.\n\u2022 Develop and customize ServiceNow components, including Forms, Flows, Workflows, UI Policies, UI Actions, Business Rules, ACLs, and UI Builder.\n\u2022 Develop and maintain server-side and client-side scripts using JavaScript.\n\u2022 Translate business requirements, user stories, and UI mockups into functional ServiceNow solutions.\n\u2022 Create and manage Update Sets and XML files to migrate configurations and data across DEV, TEST, and PROD environments.\n\u2022 Troubleshoot complex platform issues, implement bug fixes, perform root cause analysis, and provide advanced technical support.\n\u2022 Participate in discovery sessions, process definition meetings, and technical design discussions.\n\u2022 Lead requirements-gathering activities and document business processes and technical workflows.\n\u2022 Develop and deploy ServiceNow solutions using Agile development methodologies.\n\u2022 Collaborate with team leads, developers, and stakeholders to ensure successful implementation and delivery.\n\u2022 Support integrations between ServiceNow and external systems using REST APIs, SOAP, stored procedures, and messaging queues.\n\nRequired Qualifications\n\u2022 Minimum 5 years of hands-on experience with ServiceNow development and platform implementation.\n\u2022 At least 5 years of experience in one or more of the following ServiceNow modules:\n\u2022 IT Service Management (ITSM)\n\u2022 IT Asset Management (ITAM)\n\u2022 IT Operations Management (ITOM)\n\u2022 IT Business Management (ITBM)\nMinimum 5 years of experience designing and developing ServiceNow workflows and process automation.Strong understanding of the ServiceNow platform, configurations, and application development.Hands-on experience with JavaScript, including client-side and server-side scripting.ServiceNow Certified System Administrator (CSA).ServiceNow Certified Application Developer (CAD).ServiceNow Certified Implementation Specialist (CIS) certifications in at least five areas.Ability to obtain and maintain an SSA Public Trust clearance.\n\nPreferred / Desired Qualifications\n\u2022 Experience working in Agile development environments.\n\u2022 Hands-on experience with system integrations using REST, SOAP, stored procedures, and messaging queues.\n\u2022 Strong knowledge of JavaScript and HTML for UI Pages and Content Pages.\n\u2022 Experience integrating ServiceNow with Ansible Tower, Active Directory, and Splunk.\n\u2022 Experience implementing DevOps practices, automated testing, and CI/CD pipelines within ServiceNow.\n\u2022 Experience with Oracle databases and PL/SQL stored procedures.\n\u2022 Experience designing and implementing REST-based API integration services.\n\u2022 Strong written and verbal communication skills.\n\u2022 Experience creating process-flow documentation, delivering presentations, and conducting training sessions.",
+      "category": "Developer",
+      "role_category": "Developer",
+      "is_agency_lead": false,
+      "agency_badge": "",
+      "status": "active"
+    },
+    {
+      "id": "359e5fda3376",
+      "title": "Senior ServiceNow / Enterprise Service Management -ESM Platform Developer",
+      "company": "Unisoft Technology Inc",
+      "location": "Washington, US",
+      "link": "https://www.jobted.com/job/e6e1783e899914e3eecb981066d979b7",
+      "source": "JSearch",
+      "posted": "2026-12-15T00:00:00.000Z",
+      "salary": null,
+      "country": "US",
+      "is_remote": false,
+      "description": "We are seeking an experienced Senior ServiceNow / Enterprise Service Management (ESM) Platform Developer with 5+ years of hands-on ServiceNow/ESM platform experience and at least 2 years of Federal Government experience.\n\nJob Title: Senior ServiceNow / ESM Platform Developer\n\nExperience: 5+ Years ServiceNow/ESM Platform | 2+ Years Federal Experience\n\nClearance: Public Trust\n\nCertifications: CSA Required; CIS Required\n\nJob Summary:\n\nThe ideal candidate will have strong technical expertise in ServiceNow ITSM modules, JavaScript, ServiceNow APIs, Business Rules, CMDB/CSDM, UI Builder, Workspaces, and enterprise integrations. The candidate will be responsible for designing, developing, configuring, integrating, and maintaining scalable ServiceNow solutions in a Federal environment.\n\nThe successful candidate should hold both ServiceNow Certified System Administrator (CSA) and Certified Implementation Specialist (CIS) certifications and be able to work in environments requiring a Public Trust clearance.\n\nKey Responsibilities\n\n\u2022 Design, develop, configure, and maintain ServiceNow/ESM platform solutions based on business and technical requirements.\n\n\u2022 Develop and customize ServiceNow ITSM modules, including Incident, Problem, Change, Request, Knowledge, and related processes.\n\n\u2022 Develop and maintain custom ServiceNow applications and platform functionality using JavaScript.\n\n\u2022 Create and maintain Business Rules, Script Includes, Client Scripts, UI Policies, Data Policies, and other ServiceNow components.\n\n\u2022 Utilize ServiceNow APIs to develop and support integrations with enterprise applications.\n\n\u2022 Design and implement integrations using REST, SOAP, and other ServiceNow integration technologies.\n\n\u2022 Develop and maintain CMDB and CSDM implementations, including configuration items, relationships, service models, and data structures.\n\n\u2022 Build and configure modern ServiceNow experiences using UI Builder.\n\n\u2022 Develop and customize ServiceNow Workspaces to support different user and operational requirements.\n\n\u2022 Troubleshoot and resolve issues related to ServiceNow applications, integrations, workflows, scripts, and platform functionality.\n\n\u2022 Participate in platform upgrades, enhancements, releases, testing, and production deployments.\n\n\u2022 Collaborate with business analysts, ServiceNow administrators, architects, and stakeholders to translate requirements into technical solutions.\n\n\u2022 Follow ServiceNow development standards, governance, security practices, and Federal Government requirements.\n\n\u2022 Develop technical documentation for configurations, customizations, integrations, and deployment procedures.\n\n\u2022 Support continuous improvement of the ESM platform by identifying opportunities for automation, process optimization, and enhanced user experience.\n\nRequired Qualifications\n\n\u2022 5+ years of hands-on ServiceNow / ESM Platform experience.\n\n\u2022 2+ years of experience working on Federal Government projects.\n\n\u2022 Strong hands-on experience with ServiceNow ITSM modules.\n\n\u2022 Strong proficiency in JavaScript and ServiceNow scripting.\n\n\u2022 Experience working with ServiceNow APIs.\n\n\u2022 Strong experience developing Business Rules and other server-side/client-side ServiceNow components.\n\n\u2022 Hands-on experience with CMDB and CSDM.\n\n\u2022 Experience with UI Builder.\n\n\u2022 Experience developing or configuring ServiceNow Workspaces.\n\n\u2022 Strong experience with ServiceNow integrations.\n\n\u2022 Knowledge of REST/SOAP and enterprise application integration concepts.\n\n\u2022 Strong troubleshooting and problem-solving skills.\n\n\u2022 Ability to work effectively with technical teams, business stakeholders, and Federal Government customers.\n\nRequired Certifications & Clearance\n\n\u2022 ServiceNow Certified System Administrator (CSA) \u2013 Required\n\n\u2022 ServiceNow Certified Implementation Specialist (CIS) \u2013 Required\n\n\u2022 Additional relevant ServiceNow certifications are preferred.\n\nPreferred Qualifications\n\n\u2022 Experience supporting Federal Government ServiceNow implementations.\n\n\u2022 Experience with multiple ServiceNow ITSM modules.\n\n\u2022 Experience with enterprise-scale CMDB/CSDM implementations.\n\n\u2022 Experience with ServiceNow Workspaces and UI Builder.\n\n\u2022 Experience designing and troubleshooting complex ServiceNow integrations.\n\n\u2022 Knowledge of ServiceNow platform architecture and development best practices.\n\n\u2022 Additional ServiceNow certifications beyond CSA and CIS.\n\n\u2022 Experience working in environments with Federal security, compliance, and governance requirements.",
+      "category": "Developer",
+      "role_category": "Developer",
+      "is_agency_lead": false,
+      "agency_badge": "",
+      "status": "active"
+    },
     {
       "id": "7c9a92a56b3c",
       "title": "ServiceNow Developer, Satellite Asset Modernization",
@@ -10,7 +100,7 @@
       "link": "https://www.jobleads.com/us/job/servicenow-developer-satellite-asset-modernization--washington--baltimore--eba34ab3a82428d3c6d7c7697a46fde3b",
       "source": "JSearch",
       "posted": "2026-12-14T00:00:00.000Z",
-      "salary": null,
+      "salary": 105000,
       "country": "US",
       "is_remote": false,
       "description": "Planet Group (United States) is seeking a ServiceNow ITSM Developer to support and enhance a customized platform used for satellite assets, regulatory workflows, and operational processes. The role focuses on custom modules, automation, and modernizing a platform that supports mission-critical asset tracking.\n\nYou will design solutions with technical teams and stakeholders, configure workflows, and ensure satellite asset data is accurately tracked.",
@@ -28,7 +118,7 @@
       "link": "https://www.jobleads.com/us/job/cleared-servicenow-developer-federal-mission-solutions--washington--eb411787be84704cfc0200e142a53b830",
       "source": "JSearch",
       "posted": "2026-12-14T00:00:00.000Z",
-      "salary": null,
+      "salary": 85000,
       "country": "US",
       "is_remote": false,
       "description": "IntelliDyne, LLC is seeking a ServiceNow Developer to support a mission-focused federal program in Washington, DC. The role designs and enhances applications, modules, workflows, integrations, and automations in a secure environment, while supporting platform upgrades, troubleshooting, performance, security, compliance, and end users.\n\nThe position lists an $85,000\u2013$165,000 salary and a hybrid schedule of three onsite and two remote days.\n\nQualifications\n\u2022 Active Secret clearance is required on day one; TS is preferred.\n\u2022 At least 3 years of hands-on ServiceNow development experience.\n\u2022 Bachelor's degree in computer science or a related field.\n\u2022 Strong proficiency with JavaScript, Glide API, Flow Designer, and ServiceNow scripting.\n\u2022 Experience with ServiceNow modules such as ITSM, CMDB, and Service Catalog.\n\u2022 Familiarity with ITIL processes and secure federal environments.\n\u2022 Ability to work onsite in Washington, DC.\n\nResponsibilities\n\u2022 Design, develop, and customize ServiceNow applications, modules, and workflows.\n\u2022 Build and maintain scripts, UI policies, business rules, client scripts, and automation.\n\u2022 Develop integrations using REST/SOAP APIs and other data exchange methods.\n\u2022 Support upgrades, patches, and platform enhancements.\n\u2022 Gather stakeholder requirements and translate them into technical solutions.\n\u2022 Troubleshoot issues, optimize performance, and ensure platform security and compliance.\n\u2022 Maintain documentation and support end users as needed.",
@@ -52,6 +142,78 @@
       "description": "GovCIO is hiring a ServiceNow Administrator/Developer SME to support its USSS Network Operations and Security Center proposal in Washington, DC. The hybrid role guides ITSM strategy and service delivery, designs reports and dashboards, configures ServiceNow modules, and administers applications and workflows.\n\nCandidates need substantial IT and ServiceNow development experience, a bachelor's degree or commensurate experience, and U.S. citizenship to acquire a Top Secret Clearance.",
       "category": "Developer",
       "role_category": "Developer",
+      "is_agency_lead": false,
+      "agency_badge": "",
+      "status": "active"
+    },
+    {
+      "id": "672668bb2663",
+      "title": "Remote ServiceNow Developer | Secret Clearance",
+      "company": "Federal Staffing Solutions Inc.",
+      "location": "Fort Meade, US",
+      "link": "https://www.jobleads.com/us/job/remote-servicenow-developer-secret-clearance--fort-meade--ec875b406c3dece428b0818ca923d41f7",
+      "source": "JSearch",
+      "posted": "2026-12-14T00:00:00.000Z",
+      "salary": 156000,
+      "country": "US",
+      "is_remote": true,
+      "description": "Federal Staffing Solutions Inc. is seeking a ServiceNow Developer to support our client from Fort Meade, MD with a mostly remote schedule and occasional on-site weeks. You must hold a US citizenship, a Secret clearance, and a DoD 8570 IAT level II or higher certification.\n\nA Bachelor\u2019s degree plus 4\u20138 years of experience (or 2\u20136 with a Master\u2019s) is required for consideration. You will design, configure, and integrate ServiceNow modules (ITSM, OMT, TSM, TSOM, Workforce Management), build forms,",
+      "category": "Developer",
+      "role_category": "Developer",
+      "is_agency_lead": false,
+      "agency_badge": "",
+      "status": "active"
+    },
+    {
+      "id": "d7ac6813a760",
+      "title": "Senior ServiceNow / Enterprise Service Management -ESM Platform Developer",
+      "company": "Unisoft Technology Inc",
+      "location": "Mt Rainier, US",
+      "link": "https://www.adzuna.com/details/6004345969",
+      "source": "JSearch",
+      "posted": "2026-12-14T00:00:00.000Z",
+      "salary": null,
+      "country": "US",
+      "is_remote": false,
+      "description": "We are seeking an experienced Senior ServiceNow / Enterprise Service Management (ESM) Platform Developer with 5+ years of hands-on ServiceNow/ESM platform experience and at least 2 years of Federal Government experience.\n\nJob Title: Senior ServiceNow / ESM Platform Developer\nExperience: 5+ Years ServiceNow/ESM Platform | 2+ Years Federal Experience\nClearance: Public Trust\nCertifications: CSA Required; CIS Required\n\nJob Summary:\n\nThe ideal candidate will have strong technical expertise in ServiceNow ITSM modules, JavaScript, ServiceNow APIs, Business Rules, CMDB/CSDM, UI Builder, Workspaces, and enterprise integrations. The candidate will be responsible for designing, developing, configuring, integrating, and maintaining scalable ServiceNow solutions in a Federal environment.\n\nThe successful candidate should hold both ServiceNow Certified System Administrator (CSA) and Certified Implementation Specialist (CIS) certifications and be able to work in environments requiring a Public Trust clearance.\n\nKey Responsibilities\n\u2022 Design, develop, configure, and maintain ServiceNow/ESM platform solutions based on business and technical requirements.\n\u2022 Develop and customize ServiceNow ITSM modules, including Incident, Problem, Change, Request, Knowledge, and related processes.\n\u2022 Develop and maintain custom ServiceNow applications and platform functionality using JavaScript.\n\u2022 Create and maintain Business Rules, Script Includes, Client Scripts, UI Policies, Data Policies, and other ServiceNow components.\n\u2022 Utilize ServiceNow APIs to develop and support integrations with enterprise applications.\n\u2022 Design and implement integrations using REST, SOAP, and other ServiceNow integration technologies.\n\u2022 Develop and maintain CMDB and CSDM implementations, including configuration items, relationships, service models, and data structures.\n\u2022 Build and configure modern ServiceNow experiences using UI Builder.\n\u2022 Develop and customize ServiceNow Workspaces to support different user and operational requirements.\n\u2022 Troubleshoot and resolve issues related to ServiceNow applications, integrations, workflows, scripts, and platform functionality.\n\u2022 Participate in platform upgrades, enhancements, releases, testing, and production deployments.\n\u2022 Collaborate with business analysts, ServiceNow administrators, architects, and stakeholders to translate requirements into technical solutions.\n\u2022 Follow ServiceNow development standards, governance, security practices, and Federal Government requirements.\n\u2022 Develop technical documentation for configurations, customizations, integrations, and deployment procedures.\n\u2022 Support continuous improvement of the ESM platform by identifying opportunities for automation, process optimization, and enhanced user experience.\n\nRequired Qualifications\n\u2022 5+ years of hands-on ServiceNow / ESM Platform experience.\n\u2022 2+ years of experience working on Federal Government projects.\n\u2022 Strong hands-on experience with ServiceNow ITSM modules.\n\u2022 Strong proficiency in JavaScript and ServiceNow scripting.\n\u2022 Experience working with ServiceNow APIs.\n\u2022 Strong experience developing Business Rules and other server-side/client-side ServiceNow components.\n\u2022 Hands-on experience with CMDB and CSDM.\n\u2022 Experience with UI Builder.\n\u2022 Experience developing or configuring ServiceNow Workspaces.\n\u2022 Strong experience with ServiceNow integrations.\n\u2022 Knowledge of REST/SOAP and enterprise application integration concepts.\n\u2022 Strong troubleshooting and problem-solving skills.\n\u2022 Ability to work effectively with technical teams, business stakeholders, and Federal Government customers.\n\nRequired Certifications & Clearance\n\u2022 ServiceNow Certified System Administrator (CSA) \u2013 Required\n\u2022 ServiceNow Certified Implementation Specialist (CIS) \u2013 Required\n\u2022 Additional relevant ServiceNow certifications are preferred.\n\nPreferred Qualifications\n\u2022 Experience supporting Federal Government ServiceNow implementations.\n\u2022 Experience with multiple ServiceNow ITSM modules.\n\u2022 Experience with enterprise-scale CMDB/CSDM implementations.\n\u2022 Experience with ServiceNow Workspaces and UI Builder.\n\u2022 Experience designing and troubleshooting complex ServiceNow integrations.\n\u2022 Knowledge of ServiceNow platform architecture and development best practices.\n\u2022 Additional ServiceNow certifications beyond CSA and CIS.\n\u2022 Experience working in environments with Federal security, compliance, and governance requirements.",
+      "category": "Developer",
+      "role_category": "Developer",
+      "is_agency_lead": false,
+      "agency_badge": "",
+      "status": "active"
+    },
+    {
+      "id": "1d35f04d2879",
+      "title": "Senior ServiceNow Platform Architect | Secret Clearance",
+      "company": "Ares Enterprise",
+      "location": "Adelphi, US",
+      "link": "https://us.trabajo.org/job-2439-2f7da344cfcc973f919ea6c39f3b7d7d",
+      "source": "JSearch",
+      "posted": "2026-12-14T00:00:00.000Z",
+      "salary": null,
+      "country": "US",
+      "is_remote": false,
+      "description": "Ares Enterprise, LLC is seeking a Senior ServiceNow Developer to support the U.S. Army Research Laboratory in developing, enhancing, and modernizing enterprise applications. The role covers HRSD, SPM, WSD, and App Engine, with hands-on development of scalable solutions in a Department of Defense environment.\n\nA relevant bachelor's degree or equivalent experience is required, as is the ability to obtain and maintain a U.S. Government Secret security clearance.\nJ-18808-Ljbffr",
+      "category": "Developer",
+      "role_category": "Developer",
+      "is_agency_lead": false,
+      "agency_badge": "",
+      "status": "active"
+    },
+    {
+      "id": "b16b7ce836bc",
+      "title": "ServiceNow Platform Architect \u2013 Build a Secure Federal Enclave",
+      "company": "LightFeather",
+      "location": "Alexandria, US",
+      "link": "https://www.jobleads.com/us/job/servicenow-platform-architect-build-a-secure-federal-enclave--alexandria--e2accc93e165bae80a68eb923c6bf0f38",
+      "source": "JSearch",
+      "posted": "2026-12-14T00:00:00.000Z",
+      "salary": 180000,
+      "country": "US",
+      "is_remote": false,
+      "description": "LightFeather is seeking a ServiceNow Platform Engineer to build and own a new environment for a federal program in a secure enclave. The role covers provisioning, configuration, security hardening, integrations, readiness validation, platform upgrades, and ongoing improvement, including support for ITSM and CMDB modules.\n\nYou will establish platform standards, maintain MID Servers, support ATO activities, and coordinate with security, infrastructure, and program stakeholders.\n\nQualifications\n\u2022 5+ years of hands-on experience administering, configuring, and engineering on the ServiceNow platform.\n\u2022 Experience standing up new ServiceNow instances or leading instance-level builds and migrations.\n\u2022 Strong server-side and client-side JavaScript scripting ability, including Glide APIs, Business Rules, and Script Includes.\n\u2022 Experience installing and configuring MID Servers and developing platform integrations using REST/SOAP web services.\n\u2022 ServiceNow Certified System Administrator (CSA) certification.\n\u2022 Familiarity with NIST, FISMA, and STIGs; U.S. citizenship and Top Secret clearance are required.\n\u2022 Experience on Agile/Scrum project teams and strong communication and listening skills.\n\nResponsibilities\n\u2022 Stand up, configure, secure, and maintain a new ServiceNow environment in a secure federal enclave.\n\u2022 Establish instance architecture, baseline configurations, and administration standards.\n\u2022 Install and maintain MID Servers and establish secure connectivity.\n\u2022 Configure authentication, authorization, and access management, including LDAP/Active Directory, SSO/SAML, and role-based controls.\n\u2022 Harden the platform to federal standards and support Assessment and Authorization (ATO) activities.\n\u2022 Develop and maintain enterprise integrations using REST/SOAP web services and IntegrationHub.\n\u2022 Support implementation and optimization of ITSM and CMDB modules.\n\u2022 Maintain update sets, environment documentation, build procedures, and technical design records.\n\u2022 Use Agile/Scrum to manage platform and development work and coordinate with program stakeholders.",
+      "category": "Administrator",
+      "role_category": "Administrator",
       "is_agency_lead": false,
       "agency_badge": "",
       "status": "active"
@@ -118,7 +280,7 @@
       "link": "https://talents.vaia.com/companies/greenberg-larraby-inc-gli/washington/remote-servicenow-developer-for-it-real-estate-ops-279859430/",
       "source": "JSearch",
       "posted": "2026-12-12T00:00:00.000Z",
-      "salary": null,
+      "salary": 47250,
       "country": "US",
       "is_remote": true,
       "description": "A technology solutions company is seeking a remote ServiceNow Developer to enhance its ServiceNow platform. The role includes customizing applications, integrating with external tools, and maintaining documentation. Candidates should have over 4 years of ServiceNow experience, JavaScript proficiency, and excellent communication skills. A ServiceNow Certified Application Developer certification is preferred. The position offers a competitive benefits package including health care and retirement plans.",
@@ -136,7 +298,7 @@
       "link": "https://talents.vaia.com/companies/a3-consulting/silver-spring/remote-servicenow-security-developer-top-secret-cleared-280342069/",
       "source": "JSearch",
       "posted": "2026-12-12T00:00:00.000Z",
-      "salary": null,
+      "salary": 135000,
       "country": "US",
       "is_remote": true,
       "description": "A3 Consulting, LLC is seeking a ServiceNow Development Security Engineer for a short-term, remote role supporting an Insider Threat program. The engineer will build and maintain applications, write and test scripts, configure application data and permissions, troubleshoot defects, and help apply approved security controls through release. The annual salary range is $135,000\u2013$150,000, with medical, dental, vision, retirement matching, paid leave, and professional development benefits.",
@@ -180,6 +342,78 @@
       "role_category": "Developer",
       "is_agency_lead": true,
       "agency_badge": "C2C / Agency Contract",
+      "status": "active"
+    },
+    {
+      "id": "79e753adb414",
+      "title": "Remote ServiceNow Developer (US Citizen, DHS Clearance)",
+      "company": "Marathon TS",
+      "location": "Washington, US",
+      "link": "https://talents.vaia.com/companies/marathon-ts/washington/remote-servicenow-developer-us-citizen-dhs-clearance-279860052/",
+      "source": "JSearch",
+      "posted": "2026-12-12T00:00:00.000Z",
+      "salary": 100000,
+      "country": "US",
+      "is_remote": true,
+      "description": "Marathon TS is seeking a ServiceNow Developer to support the Client DEEP program, delivering comprehensive ServiceNow configurations and integrations across enterprise platforms. The role emphasizes secure, compliant development practices and close collaboration with government stakeholders. Applicants should have 5+ years of ServiceNow experience, U.S. citizenship, and the ability to obtain a DHS\u00a0background clearance.",
+      "category": "Developer",
+      "role_category": "Developer",
+      "is_agency_lead": false,
+      "agency_badge": "",
+      "status": "active"
+    },
+    {
+      "id": "a676cc31f0a6",
+      "title": "Remote ServiceNow Developer & Digital Solutions Consultant",
+      "company": "Nuvitek LLC",
+      "location": "",
+      "link": "https://talents.vaia.com/companies/nuvitek-llc/arlington/remote-servicenow-developer-digital-solutions-consultant-280360297/",
+      "source": "JSearch",
+      "posted": "2026-12-12T00:00:00.000Z",
+      "salary": 81000,
+      "country": null,
+      "is_remote": true,
+      "description": "N\u00fcvitek is seeking a Service Now Consultant (Developer) to help modernize customer applications and enhance the Service Now platform through low-code solutions.\n\nWorking remotely with developers and engineers in an Agile environment, you will design and build features, workflows, service requests, and related data flows.\n\nCandidates should bring a relevant bachelor's degree, substantial Service Now implementation experience, strong communication skills, and an applicable Service Now certification.",
+      "category": "Developer",
+      "role_category": "Developer",
+      "is_agency_lead": false,
+      "agency_badge": "",
+      "status": "active"
+    },
+    {
+      "id": "c04adeb7e296",
+      "title": "ServiceNow SAM Developer",
+      "company": "Leidos",
+      "location": "Hillcrest Heights, US",
+      "link": "https://www.jobleads.com/us/job/servicenow-sam-developer--hillcrest-heights--eb91248785206fafba61fb5a628253627",
+      "source": "JSearch",
+      "posted": "2026-12-12T00:00:00.000Z",
+      "salary": 108000,
+      "country": "US",
+      "is_remote": false,
+      "description": "Job Description\n\nDescription\n\nLeidos is seeking an experienced ServiceNow SAM Developer to join our Strategic Operations Project Team that is chartered to transition AFDW ITSM BMC Helix to ServiceNow.\n\nAs a ServiceNow Developer, you will be the hands-on engineering force behind the IT Service Management (ITSM) modernization efforts for the Air Force District of Washington (AFDW) and the Department of the Air Force (DAF). Working in close coordination with architects and business stakeholders, you will build, configure, and deploy the automated workflows, custom applications, and system integrations that replace legacy, siloed processes. Your ability to write clean code, establish modern API integrations, and leverage ServiceNow out-of-the-box capabilities is vital to delivering secure, efficient, and user-centric solutions that directly support DAF mission readiness and day-to-day operations.\n\nThe Challenge:\n\n\u2022 SAM & ITAM Module Engineering.\n\n\u2022 Module Configuration: Build, configure, and maintain ServiceNow SAM Pro, SaaS Management, and related HAM Pro integrations.\n\n\u2022 License & Compliance Operations: Implement and maintain software entitlement models, license metrics, normalization rules, and automated reconciliation engines.\n\n\u2022 Lifecycle Automation: Design end-to-end asset lifecycle automations (e.g., software request, allocation, harvesting/reclamation, renewal, and retirement) using Flow Designer, Workflow Editor, and Scoped Applications.\n\n\u2022 Platform Development & Customization.\n\n\u2022 Full-Lifecycle Development: Design, code, debug, test, document, and deploy scalable solutions across the ServiceNow platform.\n\n\u2022 Core Scripting & Logic: Implement clean, maintainable logic using Script Includes, Business Rules, Client Scripts, UI Actions, UI Policies, and Service Portal widgets following strict enterprise coding standards.\n\n\u2022 Data Architecture: Optimize ServiceNow data models, CMDB relationships, and asset table schemas for performance and integrity.\n\n\u2022 Integrations, Data Management & Reporting.\n\n\u2022 Data Ingestion & Mapping: Execute data imports, transform maps, and scheduled jobs to synchronize third-party discovery data, vendor portals, and procurement systems.\n\n\u2022 Analytics & Visibility: Build and maintain actionable SAM dashboards, executive compliance reports, custom database views, and automated audit reports.\n\n\u2022 Release, Maintenance & Governance.\n\n\u2022 Deployment & Change Management: Prepare technical design specifications and migrate update sets/scoped applications across sub-production and production instances.\n\n\u2022 Upgrades & Testing: Lead unit testing, resolve defects, support platform upgrades, patching, and automated test framework (ATF) validations.\n\n\u2022 Emerging Platform Capabilities: Explore and integrate ServiceNow AI innovations (e.g., Now Assist and AI agents) to optimize asset operations and user self-service.\n\n\u2022 Stakeholder Collaboration & Enablement.\n\n\u2022 Requirements Translation: Partner closely with IT Asset Managers, Procurement, and ITIL process owners to translate business licensing rules into technical platform specifications.\n\n\u2022 Knowledge Transfer: Author technical architecture documents, administrative runbooks, and user-fac\u0327ing knowledge bases; mentor and onboard fellow team members.\n\nWhat Sets You Apart:\n\n\u2022 Requires a Bachelors degree computer science, Information Systems, IT, Engineering, or related field and 8+ years of prior relevant experience or a Masters degree with 6+ years of prior relevant experience additional years of experience will be accepted in lieu of a degree.\n\n\u2022 At least 4 years of ServiceNow development and scripting experience (JavaScript, Glide APIs, HTML, XML), with deep proficiency in Flow Designer, IntegrationHub, and API integrations.\n\n\u2022 ServiceNow Certified System Administrator or ServiceNow Certified Application Developer, required.\n\n\u2022 Advanced ServiceNow Certifications: Certified Implementation Specialist (CIS) in ITSM, preferred.\n\n\u2022 Strong expertise in ITAM (SAM/HAM) and ITOM (CMDB, Discovery, Service Mapping) modules.\n\n\u2022 Proven experience in large-scale ServiceNow implementations and platform governance.\n\nYou Might Also Have:\n\n\u2022 Master\u2019s degree in IT or a related field.\n\n\u2022 Certified Application Developer.\n\n\u2022 ITIL v4 Foundations Certification, a plus.\n\n\u2022 BMC Helix or BMC Remedy experience.\n\n#AFNCR\n\nPay Range $107,900.00 - $195,050.00\n\nThe Leidos pay range for this job level is a general guideline onlyand not a guarantee of compensation or salary. Additional factors considered in extending an offer include (but are not limited to) responsibilities of the job, education, experience, knowledge, skills, and abilities, as well as internal equity, alignment with market data, applicable bargaining agreement (if any), or other law.\n\nAbout Leidos\n\nLeidos is an industry and technology leader serving government and commercial customers with smarter, more efficient digital and mission innovations. Headquartered in Reston, Virginia, with 47,000 global employees, Leidos reported annual revenues of approximately $16.7 billion for the fiscal year ended January 3, 2025. For more information, www.Leidos.com.\n\nPay and Benefits\n\n\u2022 competitive compensation\n\n\u2022 Health and Wellness programs\n\n\u2022 Income Protection\n\n\u2022 Paid Leave and Retirement\n\nMore details are available at www.leidos.com/careers/pay-benefits.\n\nCommitment to Non-Discrimination\n\nAll qualified applicants will receive consideration for employment without regard to sex, race, ethnicity, age, national origin, citizenship, religion, physical or mental disability, medical condition, genetic information, pregnancy, family structure, marital status, ancestry, domestic partner status, sexual orientation, gender identity or expression, veteran or military status, or any other basis prohibited by law. Leidos will also consider for employment qualified applicants with criminal histories consistent with relevant laws.",
+      "category": "Developer",
+      "role_category": "Developer",
+      "is_agency_lead": true,
+      "agency_badge": "C2C / Agency Contract",
+      "status": "active"
+    },
+    {
+      "id": "a1d8efd03981",
+      "title": "Remote ServiceNow Developer: ITIL & Integrations Lead",
+      "company": "Arena Technical Resources, LLC",
+      "location": "Falls Church, US",
+      "link": "https://talents.vaia.com/companies/arena-technical-resources-llc/falls-church/remote-servicenow-developer-itil-integrations-lead-279770633/",
+      "source": "JSearch",
+      "posted": "2026-12-12T00:00:00.000Z",
+      "salary": 94500,
+      "country": "US",
+      "is_remote": true,
+      "description": "Arena Technical Resources, LLC (ATR) is looking for a ServiceNow Developer to design, develop, and customize ServiceNow solutions. This role is fully remote and involves collaborating with product owners to build scalable IT solutions while ensuring compliance with ITIL processes. The ideal candidate will have hands-on experience with the ServiceNow platform, strong JavaScript skills, and familiarity with REST/SOAP integrations. Excellent communication and collaboration abilities are key.",
+      "category": "Developer",
+      "role_category": "Developer",
+      "is_agency_lead": false,
+      "agency_badge": "",
       "status": "active"
     },
     {
@@ -370,7 +604,7 @@
       "link": "https://jobright.ai/jobs/info/6b1b30364bab701e690cc881?utm_source=1014",
       "source": "JSearch",
       "posted": "2026-12-11T00:00:00.000Z",
-      "salary": null,
+      "salary": 110000,
       "country": "US",
       "is_remote": false,
       "description": "MSM Technology is seeking a ServiceNow CMDB Developer/Admin to support a federal client. The role focuses on improving CMDB data quality and usability through data cleanup, automation, integrations, reporting, and platform improvements.\n\nResponsibilities\n\u2022 Analyze and clean up incomplete, inconsistent, or duplicated CMDB data\n\u2022 Develop and maintain backend scripts, business rules, and data transformation maps\n\u2022 Proactively identify and recommend improvements to CMDB processes, data quality, integrations and overall platform functionality\n\u2022 Take initiative in identifying gaps and presenting actionable recommendations rather than relying soley on direction or tasks\n\u2022 Implement data normalization and reconciliation logic using ServiceNow Discovery and Integration Hub\n\u2022 Collaborate with stakeholders to define data quality standards and enforce governance policies\n\u2022 Integrate CMDB with external data sources and tools (e.g., SCCM, Intune, Discovery)\n\u2022 Create and maintain custom scripts, scheduled jobs, and workflows to automate CMDB maintenance\n\u2022 Develop and support CMDB health dashboards and reporting for compliance and audit readiness\n\u2022 Complete platform upgrades and post upgrade validation\n\u2022 Create and maintain custom scripts, scheduled jobs, and workflows to automate CMDB maintenance\n\u2022 Support CMDB health dashboards and reporting for compliance and audit readiness\n\nSkills\n\u2022 3+ years of hands-on experience with ServiceNow CMDB development\n\u2022 Strong proficiency in JavaScript, Glide API, and ServiceNow backend scripting\n\u2022 Strong proficiency in HAMPro / SAMPro\n\u2022 Strong ability to assess, stabilize, and incrementally improve immature CMDBs\n\u2022 Prior involvement in asset inventory baselining or reconciliation between physical and logical access\n\u2022 Experience with data modeling, CI class structures, and relationship mapping\n\u2022 Experience with ServiceNow Integrations (Intune, SCCM)\n\u2022 Familiarity with Discovery, Service Mapping, and Integration Hub\n\u2022 Proven ability to work with raw/unstructured data and implement normalization logic\n\u2022 Understanding of ITIL processes, especially Configuration and Asset Management\n\u2022 ServiceNow Certified Implementation Specialist \u2013 Hardware Asset Management\n\u2022 ServiceNow Certified Implementation Specialist \u2013 Software Asset Management\n\nCompany Overview\n\u2022 MSM Technology is an IT company that offers information technology, telecommunication, and project management services and solutions. It was founded in 2004, and is headquartered in Quantico, Virginia, USA, with a workforce of 51-200 employees. Its website is https://msmtechinc.com/.\n\nCompany H1B Sponsorship\n\u2022 MSM Technology has a track record of offering H1B sponsorships, with 1 in 2025. Please note that this does not guarantee sponsorship for this specific role.",
@@ -424,7 +658,7 @@
       "link": "https://www.jobleads.com/us/job/servicenow-sam-pro-developer-5k-sign-on-bonus--camp-springs--e84ddc5d5af33148d559bc95fa433b3e1",
       "source": "JSearch",
       "posted": "2026-12-11T00:00:00.000Z",
-      "salary": null,
+      "salary": 120000,
       "country": "US",
       "is_remote": false,
       "description": "Base-2 Solutions is seeking an experienced ServiceNow SAM Developer for its Strategic Operations Project Team in Camp Springs, Maryland. You will develop SAM/HAM solutions, automate software asset lifecycles, maintain reports and integrations, and support testing, upgrades, and governance.\n\nApplicants need an active Secret clearance, U.S. citizenship, and a required ServiceNow certification. Benefits include a $5,000 sign-on bonus, paid health coverage, 401(k) contributions, and paid leave.",
@@ -3132,7 +3366,7 @@
       "role_category": "Consultant",
       "is_agency_lead": false,
       "agency_badge": "",
-      "status": "active"
+      "status": "archived"
     },
     {
       "id": "a07db2d8be7c",
@@ -3150,7 +3384,7 @@
       "role_category": "Developer",
       "is_agency_lead": true,
       "agency_badge": "C2C / Agency Contract",
-      "status": "active"
+      "status": "archived"
     },
     {
       "id": "a564b5b1a1ab",
@@ -3168,7 +3402,7 @@
       "role_category": "Consultant",
       "is_agency_lead": false,
       "agency_badge": "",
-      "status": "active"
+      "status": "archived"
     },
     {
       "id": "04a2b8706721",
@@ -3186,7 +3420,7 @@
       "role_category": "Other",
       "is_agency_lead": false,
       "agency_badge": "",
-      "status": "active"
+      "status": "archived"
     },
     {
       "id": "6cd7b6e6c280",
@@ -3204,7 +3438,7 @@
       "role_category": "Consultant",
       "is_agency_lead": false,
       "agency_badge": "",
-      "status": "active"
+      "status": "archived"
     },
     {
       "id": "2887495d7a6c",
@@ -3222,7 +3456,7 @@
       "role_category": "Developer",
       "is_agency_lead": false,
       "agency_badge": "",
-      "status": "active"
+      "status": "archived"
     },
     {
       "id": "32696c93fc8c",
@@ -3240,7 +3474,7 @@
       "role_category": "Platform Owner",
       "is_agency_lead": true,
       "agency_badge": "Multi-Hire (2-3+ Devs / Team)",
-      "status": "active"
+      "status": "archived"
     },
     {
       "id": "d4babfdc484f",
@@ -3258,7 +3492,7 @@
       "role_category": "Developer",
       "is_agency_lead": false,
       "agency_badge": "",
-      "status": "active"
+      "status": "archived"
     },
     {
       "id": "181f3fac6667",
@@ -3276,7 +3510,7 @@
       "role_category": "Developer",
       "is_agency_lead": true,
       "agency_badge": "C2C / Agency Contract",
-      "status": "active"
+      "status": "archived"
     },
     {
       "id": "39bd0549968a",
@@ -3294,7 +3528,7 @@
       "role_category": "Developer",
       "is_agency_lead": false,
       "agency_badge": "",
-      "status": "active"
+      "status": "archived"
     },
     {
       "id": "33cea733323e",
@@ -3312,7 +3546,7 @@
       "role_category": "Developer",
       "is_agency_lead": false,
       "agency_badge": "",
-      "status": "active"
+      "status": "archived"
     },
     {
       "id": "68ee6d09c934",
