@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T18:39:27.494674Z",
+  "updated_at": "2026-12-17T01:16:09.836089Z",
   "count": 1820,
   "jobs": [
     {
@@ -3420,7 +3420,7 @@
       "role_category": "Platform Owner",
       "is_agency_lead": false,
       "agency_badge": "",
-      "status": "active"
+      "status": "archived"
     },
     {
       "id": "63c02efb50c6",
@@ -3438,7 +3438,7 @@
       "role_category": "Developer",
       "is_agency_lead": false,
       "agency_badge": "",
-      "status": "active"
+      "status": "archived"
     },
     {
       "id": "4691c80354da",
@@ -3456,7 +3456,7 @@
       "role_category": "Developer",
       "is_agency_lead": true,
       "agency_badge": "C2C / Agency Contract",
-      "status": "active"
+      "status": "archived"
     },
     {
       "id": "d80505d86d24",
@@ -3474,7 +3474,7 @@
       "role_category": "Developer",
       "is_agency_lead": false,
       "agency_badge": "",
-      "status": "active"
+      "status": "archived"
     },
     {
       "id": "5b15a7c87caa",
