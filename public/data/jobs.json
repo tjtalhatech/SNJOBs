@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T13:51:57.821993Z",
+  "updated_at": "2026-12-19T22:44:50.595287Z",
   "count": 1837,
   "jobs": [
     {
@@ -3528,7 +3528,7 @@
       "role_category": "Platform Owner",
       "is_agency_lead": false,
       "agency_badge": "",
-      "status": "active"
+      "status": "archived"
     },
     {
       "id": "3b8f900326ce",
