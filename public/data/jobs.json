@@ -1,7 +1,25 @@
 {
-  "updated_at": "2026-12-19T22:44:50.595287Z",
-  "count": 1837,
+  "updated_at": "2026-12-20T14:04:37.041280Z",
+  "count": 1845,
   "jobs": [
+    {
+      "id": "d897e7deb62c",
+      "title": "ServiceNow Senior Consultant",
+      "company": "Deloitte",
+      "location": "Arlington, US",
+      "link": "https://www.indeed.com/viewjob?jk=2d86f4435e269805",
+      "source": "JSearch",
+      "posted": "2026-12-20T08:00:00.000Z",
+      "salary": 86700,
+      "country": "US",
+      "is_remote": false,
+      "description": "Our Deloitte Cyber team understands the unique challenges and opportunities businesses face in cybersecurity. Join our team to deliver powerful solutions to help our clients navigate the ever-changing threat landscape. Through powerful solutions and managed services that simplify complexity, we enable our clients to operate with resilience, grow with confidence, and proactively manage to secure success.\n\nRecruiting for this role ends on 03/30/2027.\n\nWork You'll Do\n\nAs a Senior Consultant, Strategy, Growth, & Transformation as a ServiceNow professional on the GPS Cyber Strategy & Transformation team, you will be responsible for..\n\n\u2022 Leading requirements workshops and stakeholder interviews to capture, validate, and document business requirements, user stories, and current-state and future-state process flows\n\n\u2022 Analyzing processes, controls, and tools to identify opportunities for ServiceNow configuration and automation across IT Operations Management, IT Asset Management, Integrated Risk Management, Security Operations, Third-Party Risk Management, and ServiceNow AI Control Tower use cases\n\n\u2022 Supporting functional design and configuration of ServiceNow solutions, including forms, workflows, notifications, service level agreements, dashboards, reports, roles, and access controls\n\n\u2022 Documenting data models, taxonomies, workflows, controls, and reporting requirements for cyber, risk, and artificial intelligence governance use cases\n\n\u2022 Producing project artifacts, including requirements documentation, functional designs, test scenarios, training materials, release notes, and deployment support materials\n\n\u2022 Collaborating with client stakeholders, functional teams, and technical teams to support demonstrations, user acceptance testing, defect triage, training, cutover activities, and solution adoption\n\nA successful candidate would possess these skills:\n\n\u2022 Ability to work independently and collaborate as part of a team\n\n\u2022 Effective written and verbal communication skills\n\n\u2022 Meticulous attention to detail and quality of work product\n\n\u2022 Ability to build and sustain professional relationships\n\n\u2022 Ability to lead projects or workstreams\n\n\u2022 Ability to manage and prioritize multiple tasks in a fast-paced and dynamic environment\n\n\u2022 Strong interpersonal skills and professional demeanor\n\n\u2022 Ability to meet deadlines\n\n\u2022 Ability to provide clear guidance to others\n\nThe Team\n\nDeloitte's Government & Public Services (GPS) practice - our people, ideas, technology and outcomes - is designed for impact. Serving federal, state, & local government clients as well as public higher education institutions, our team of professionals brings fresh perspective to help clients anticipate disruption, reimagine the possible, and fulfill their mission promise.\n\nOur Cyber Strategy & Transformation offering develops and transforms cyber programs in line with a client's strategic objectives, regulatory requirements, and risk appetite. It keeps the enterprise a step ahead of the evolving threat landscape and gives stakeholders confidence in the organization's cyber posture. Includes design of the cyber organization, governance, and risk assessments.\n\nQualifications\n\nRequired:\n\n\u2022 Bachelor's degree\n\n\u2022 Must be legally authorized to work in the United States without the need for employer sponsorship, now or at any time in the future\n\n\u2022 Must be able to obtain and maintain the required clearance for this role\n\n\u2022 Ability to travel 50%, on average, based on the work you do and the clients and industries/sectors you serve\n\n\u2022 2+ years of experience supporting ServiceNow implementation projects in a client-facing consulting role\n\n\u2022 2+ years of experience gathering business requirements, facilitating workshops, documenting process flows or user stories, and producing functional documentation\n\n\u2022 2+ years of experience designing, configuring, or implementing ServiceNow solutions in one or more of the following modules: IT Operations Management, IT Asset Management, Integrated Risk Management, Security Operations, or Third-Party Risk Management\n\n\u2022 2+ years of experience configuring ServiceNow forms, workflows, notifications, service level agreements, reports, dashboards, roles, or access controls\n\nPreferred:\n\n\u2022 ServiceNow Certified System Administrator (CSA)\n\n\u2022 ServiceNow Certified Application Developer (CAD)\n\n\u2022 ArchX (Architecture Excellence)\n\n\u2022 One or more ServiceNow Certified Implementation Specialist (CIS) certifications, including CIS-Risk and Compliance (CIS-RC), CIS-Security Incident Response (CIS-SIR), CIS-Vulnerability Response (CIS-VR), CIS-Third-Party Risk Management (CIS-TPRM), CIS-Hardware Asset Management (CIS-HAM), CIS-Software Asset Management (CIS-SAM), CIS-Service Mapping (CIS-SM), CIS-Discovery (CIS-DISCO), CIS-Event Management (CIS-EM), CIS-Data Foundations (CIS-DF), or CIS-Strategic Portfolio Management (CIS-SPM)\n\n\u2022 Experience supporting implementation and configuration of ServiceNow AI Control Tower capabilities, including AI inventory management, intake and approval workflows, lifecycle oversight, issue management, dashboards, and reporting\n\n\u2022 Experience supporting identity governance for human and non-human actors using Veza, or cyber asset discovery and configuration management database (CMDB) integration using Armis\n\nThe wage range for this role takes into account the wide range of factors that are considered in making compensation decisions including but not limited to skill sets; experience and training; licensure and certifications; and other business and organizational needs. The disclosed range estimate has not been adjusted for the applicable geographic differential associated with the location at which the position may be filled. At Deloitte, it is not typical for an individual to be hired at or near the top of the range for their role and compensation decisions are dependent on the facts and circumstances of each case. A reasonable estimate of the current range is $86,700 to $170,900.\n\nYou may also be eligible to participate in a discretionary annual incentive program, subject to the rules governing the program, whereby an award, if any, depends on various factors, including, without limitation, individual and organizational performance.",
+      "category": "Consultant",
+      "role_category": "Consultant",
+      "is_agency_lead": false,
+      "agency_badge": "",
+      "status": "active"
+    },
     {
       "id": "0b1df33ebfef",
       "title": "Expert ServiceNow CMDB Engineer",
@@ -9,7 +27,7 @@
       "location": "Dranesville, US",
       "link": "https://jobs.womenforhire.com/job/usa/dranesville-va/expert-servicenow-cmdb-engineer-522546/",
       "source": "JSearch",
-      "posted": "2026-12-19T10:00:00.000Z",
+      "posted": "2026-12-19T00:00:00.000Z",
       "salary": null,
       "country": "US",
       "is_remote": false,
@@ -27,13 +45,49 @@
       "location": "Manassas, US",
       "link": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746532",
       "source": "JSearch",
-      "posted": "2026-12-19T09:00:00.000Z",
+      "posted": "2026-12-19T00:00:00.000Z",
       "salary": 145000,
       "country": "US",
       "is_remote": false,
       "description": "Description\n\nInspired Solutions, Inc. is recruiting for a proposed federal ServiceNow project. Employment is contingent on contract award. We are interviewing now for an anticipated January 13, 2027 start, subject to award and government access approvals.\n\nBuild the workflows that federal and state reviewers use to check food assistance cases. You will inherit a working ServiceNow application, trace defects from a case record to a business rule, and deliver tested fixes that preserve the accuracy of reports.\n\nConfigure modules and custom scoped applications. Write client and server JavaScript, use Flow Designer, Business Rules, Script Includes and UI Policies, and integrate services through REST and SOAP. Work with analysts to reproduce issues, test changes and support releases.\n\nRequirements\n\nCurrent ServiceNow Certified Application Developer (CAD) certification and demonstrated Jira experience are required. You need hands-on ServiceNow development, configuration, integration and production support experience on large implementations. Experience with Public Sector Digital Services, Customer Service Management, Service Mapping or scoped apps is relevant. Enterprise or federal experience is preferred.\n\nFull-time W-2 position. Work remotely from the United States or its territories or holdings using government-issued equipment. You must be authorized to work in the U.S. and meet applicable federal background investigation requirements. Duties involving software development, database administration or substantial access to sensitive data require an active Tier 2 investigation.\n\nPlease apply with a current r\u00e9sum\u00e9, relevant credentials and earliest availability. Candidates selected for the proposal will be asked to sign a letter of intent. Please do not include sensitive personal identifiers or confidential client data.\n\nInspired Solutions, Inc. is an Equal Opportunity Employer. Veterans and military spouses are encouraged to apply.",
       "category": "Developer",
       "role_category": "Developer",
+      "is_agency_lead": false,
+      "agency_badge": "",
+      "status": "active"
+    },
+    {
+      "id": "f94e7c35ae10",
+      "title": "ServiceNow Developer Technical Transformation Consultant (TS ... Jobs",
+      "company": "Deloitte",
+      "location": "Arlington, US",
+      "link": "https://www.clearancejobs.com/jobs/9396702/servicenow-developer-technical-transformation-consultant-ts",
+      "source": "JSearch",
+      "posted": "2026-12-19T00:00:00.000Z",
+      "salary": 97700,
+      "country": "US",
+      "is_remote": false,
+      "description": "Our Deloitte Enterprise Performance team is at the forefront of enterprise technology, working across finance, supply chain, and IT operations to deliver holistic performance improvement and digital transformation. Join our team of strategic advisers and architects, differentiated by our industry depth to collaborate with leading solution providers and leverage your experience in strategy, process\u00a0design, technology enablement, and operational services to enable heart-of-the-business solutions.\n\nWork you'll do\n\nAs a Consultant, Technical Transformation on the GPS ServiceNow team, you will be responsible for:\n\u2022 Supporting ServiceNow application development for an intelligence community client using ServiceNow development best practices and platform capabilities\n\u2022 Configuring and developing solutions across ServiceNow modules such as Strategic Portfolio Management, Information Technology Service Management, Customer Service Management, and Service Portal\n\u2022 Collaborating with client stakeholders, information technology personnel, process subject matter specialists, and engineering and support teams to assess processes and identify automation opportunities\n\u2022 Designing, implementing, testing, deploying, supporting, and operating ServiceNow Robotic Process Automation solutions in the client environment\n\u2022 Serving as a process engineer, technology implementer, solution developer, and client advisor across the engagement\n\nA successful candidate would possess these skills:\n\u2022 Ability to work independently and collaborate as part of a team\n\u2022 Effective written and verbal communication skills\n\u2022 Meticulous attention to detail and quality of work product\n\u2022 Ability to build and sustain professional relationships\n\u2022 Ability to lead projects or workstreams\n\u2022 Ability to manage and prioritize multiple tasks in a fast-paced and dynamic environment\n\u2022 Strong interpersonal skills and professional demeanor\n\u2022 Ability to meet deadlines\n\u2022 Ability to provide clear guidance to others\n\nThe team\n\nDeloitte's Government & Public Services (GPS) practice - our people, ideas, technology and outcomes - is designed for impact. Serving federal, state, & local government clients as well as public higher education institutions, our team of professionals brings fresh perspective to help clients anticipate disruption, reimagine the possible, and fulfill their mission promise.\n\nOur ServiceNow offering designs, implements, delivers strategies and technologies to make processes more efficient.\n\nQualifications\n\nRequired:\n\u2022 Bachelor's degree\n\u2022 Active TS/SCI security clearance with an active polygraph\n\u2022 2+ years of experience as a ServiceNow Developer or in back-end development\n\u2022 2+ years of experience with ServiceNow modules such as Strategic Portfolio Management, Information Technology Service Management, Customer Service Management, or Service Portal\n\u2022 Ability to work on site 100% of the time in Chantilly, Virginia\n\u2022 Must be legally authorized to work in the United States without the need for employer sponsorship, now or at any time in the future.\n\nPreferred:\n\u2022 Master's degree\n\u2022 ServiceNow Certified System Administrator (CSA) certification\n\u2022 Experience administering or managing the ServiceNow platform\n\nThe wage range for this role takes into account the wide range of factors that are considered in making compensation decisions including but not limited to skill sets; experience and training; licensure and certifications; and other business and organizational needs. The disclosed range estimate has not been adjusted for the applicable geographic differential associated with the location at which the position may be filled. At Deloitte, it is not typical for an individual to be hired at or near the top of the range for their role and compensation decisions are dependent on the facts and circumstances of each case. A reasonable estimate of the current range is $97,700 to $162,800.\n\nYou may also be eligible to participate in a discretionary annual incentive program, subject to the rules governing the program, whereby an award, if any, depends on various factors, including, without limitation, individual and organizational performance.\n\n#CJ1\n\nSNOW_FY27_Social #GPSEP2026",
+      "category": "Developer",
+      "role_category": "Developer",
+      "is_agency_lead": false,
+      "agency_badge": "",
+      "status": "active"
+    },
+    {
+      "id": "b29434087012",
+      "title": "ServiceNow Database Administrator Senior Consultant (TS SCI w... Jobs",
+      "company": "Deloitte",
+      "location": "Arlington, US",
+      "link": "https://www.clearancejobs.com/jobs/9396700/servicenow-database-administrator-senior-consultant-ts-sci-w?source=job_search",
+      "source": "JSearch",
+      "posted": "2026-12-19T00:00:00.000Z",
+      "salary": 113000,
+      "country": "US",
+      "is_remote": false,
+      "description": "Our Deloitte Enterprise Performance team is at the forefront of enterprise technology, working across finance, supply chain, and IT operations to deliver holistic performance improvement and digital transformation. Join our team of strategic advisers and architects, differentiated by our industry depth to collaborate with leading solution providers and leverage your experience in strategy, process\u00a0design, technology enablement, and operational services to enable heart-of-the-business solutions.\n\nWork You'll Do\n\nAs a Project - Senior Consultant, Technical Transformation on the ServiceNow and Cloud Engineering team, you will be responsible for:\n\u2022 Administer and optimize databases that support a self-hosted ServiceNow environment hosted in Amazon Web Services (AWS)\n\u2022 Perform database backup, recovery, patching, tuning, and maintenance activities to support performance, reliability, and availability\n\u2022 Support ServiceNow upgrades, troubleshoot production issues, and resolve database-related incidents affecting platform operations\n\u2022 Manage AWS database resources and implement controls that support security, compliance, and data integrity requirements\n\u2022 Automate routine administration tasks, maintain technical documentation, and provide on-call support for critical issues\n\nA successful candidate would possess these skills:\n\u2022 Ability to work independently and collaborate as part of a team\n\u2022 Effective written and verbal communication skills\n\u2022 Meticulous attention to detail and quality of work product\n\u2022 Ability to build and sustain professional relationships\n\nThe Team\n\nDeloitte's Government & Public Services (GPS) practice - our people, ideas, technology and outcomes - is designed for impact. Serving federal, state, & local government clients as well as public higher education institutions, our team of professionals brings fresh perspective to help clients anticipate disruption, reimagine the possible, and fulfill their mission promise.\n\nOur ServiceNow offering designs, implements, and delivers strategies and technologies to increase the efficient and value delivery by the enterprise IT function.\n\nThe Project Delivery Talent Model is designed for professionals with specialized skills that align to a current client need. Team members focus on delivering services to clients, without additional expectations related to business development or promotion. Their employment is tied to their role on a project, and they are eligible for a benefits package that is competitive for project delivery-focused professionals.\n\nQualifications\n\nRequired:\n\u2022 Bachelor's degree\n\u2022 ServiceNow Certified System Administrator (CSA) certification required\n\u2022 3+ years of experience supporting self-hosted ServiceNow environments\n\u2022 3+ years of experience administering databases in Amazon Web Services (AWS) environments\n\u2022 3+ years of experience with database backup, recovery, patching, and performance tuning\n\u2022 3+ years of experience supporting platform upgrades, incident troubleshooting, and root cause analysis\n\u2022 3+ years of experience implementing database security controls, access management, and audit support\n\u2022 Must be legally authorized to work in the United States without the need for employer sponsorship, now or at any time in the future\n\u2022 Active TS/SCI with Polygraph security clearance required\n\u2022 Ability to work onsite 100% of the time in Chantilly, VA\n\nFor individuals assigned and/or hired to work in Virginia, Deloitte is required by law to include a reasonable estimate of the compensation range for this role. This compensation range is specific to Virginia and takes into account the wide range of factors that are considered in making compensation decisions including but not limited to skill sets; experience and training; licensure and certifications; and other business and organizational needs. At Deloitte, it is not typical for an individual to be hired at or near the top of the range for their role and compensation decisions are dependent on the facts and circumstances of each case. A reasonable estimate of the current range is $113,000 to $188,400.\n\nYou may also be eligible to participate in a discretionary annual incentive program, subject to the rules governing the program, whereby an award, if any, depends on various factors, including, without limitation, individual and organizational performance.\n\n#CJ1 #LI-KD5 #GPSEP2026\n\nSNOW_FY27_Social",
+      "category": "Consultant",
+      "role_category": "Consultant",
       "is_agency_lead": false,
       "agency_badge": "",
       "status": "active"
@@ -106,6 +160,96 @@
       "description": "LightFeather is hiring a ServiceNow Queue / Release Manager for our Platforms Team. You'll run the front door, triaging, routing, and tracking every inbound ticket for our Platform Support and ITSM Support teams, and you'll own the path to production, coordinating releases, update sets, and change approvals across product teams.\n\nOn a large federal ServiceNow platform, hundreds of tickets come in every week and dozens of changes move toward production every sprint. When the right ticket reaches the right team and every release goes out clean, nobody notices. When they don't, users wait, SLAs slip, and a bad update set takes down a workflow people rely on. This is a hands-on role for someone who knows the platform well enough to solve Tier 1 and Tier 2 issues themselves, and who is organized enough to keep many moving parts on schedule.\n\n\u2022 Location: Fully remote\n\n\u2022 Job Type: Full-time\n\n\u2022 Salary: $100,000\u2013$120,000 annually\n\n\u2022 Clearance Requirement: U.S. citizenship is required. An active Secret clearance is preferred, and LightFeather will sponsor a clearance for qualified candidates.\n\nKey Responsibilities\n\nQueue Management\n\n\u2022 Monitor, triage, and assign inbound ServiceNow tickets (incidents, requests, enhancements, and defects) for the Platform Support and ITSM Support teams, matching work to team expertise and capacity\n\n\u2022 Provide Tier 1 and Tier 2 support for the ServiceNow platform, resolving issues with ITSM modules, workflows, forms, notifications, and platform performance\n\n\u2022 Track SLAs and ticket aging; escalate at-risk items and keep requesters and stakeholders informed\n\n\u2022 Coordinate tickets that need several support groups, ensuring clean hand-offs and clear ownership\n\n\u2022 Produce queue metrics and reports (volume, backlog, aging, and SLA attainment) for team leads, product owners, and government leadership\n\n\u2022 Recommend improvements to assignment rules, categorization, and intake forms based on queue trends\n\nRelease Management\n\n\u2022 Maintain the release calendar and coordinate the scheduling of enhancements, fixes, and configuration changes across product teams\n\n\u2022 Manage update sets and application deployments through development, test, and production instances, verifying completeness and resolving collisions before promotion\n\n\u2022 Prepare change requests for the Change Advisory Board (CAB) and make sure release documentation, test evidence, and approvals are in place\n\n\u2022 Coordinate user acceptance testing (UAT) and regression testing with developers, testers, and business stakeholders\n\n\u2022 Support ServiceNow family upgrades and patches, including upgrade planning, skipped-record review, and post-upgrade validation\n\n\u2022 Publish release notes and communicate upcoming changes and outages to users and stakeholders\n\n\u2022 Track post-release issues and lead rollback or remediation when needed\n\nCollaboration & Process\n\n\u2022 Serve as the liaison between the Platforms Team, other support groups, and our federal customer\n\n\u2022 Take part in Agile ceremonies and align release timing with sprint goals\n\n\u2022 Document queue and release procedures and keep them current\n\n\u2022 Support ITIL practices and agency change-control and security requirements\n\nWhat Success Looks Like\n\n\u2022 Every inbound ticket triaged and assigned quickly, with nothing sitting unowned in a queue\n\n\u2022 SLA attainment that holds steady or improves, with at-risk tickets flagged before they breach\n\n\u2022 A release calendar every product team trusts, with no surprise deployments\n\n\u2022 Update sets that promote cleanly, with collisions caught and resolved before production, not after\n\n\u2022 CAB packages that are complete the first time, and releases that go out with documented testing and approvals\n\n\u2022 Leadership that gets clear, accurate queue and release metrics without having to ask twice\n\nRequired Qualifications\n\n\u2022 U.S. citizenship, and the ability to obtain and maintain a federal security clearance\n\n\u2022 5+ years of experience in IT service management, platform support, or release coordination, including 3+ years working hands-on in ServiceNow\n\n\u2022 Experience triaging and managing ticket queues for one or more ServiceNow support teams, including SLA tracking\n\n\u2022 Working knowledge of ServiceNow ITSM modules (Incident, Request, Problem, Change) and core platform administration\n\n\u2022 Experience moving update sets between instances, and with change management and CAB processes\n\n\u2022 Familiarity with ITIL practices and with working in an Agile environment\n\n\u2022 ServiceNow Certified System Administrator (CSA)\n\n\u2022 Strong organization and follow-through across many concurrent tickets and releases\n\n\u2022 Clear written and verbal communication with developers, product owners, and government stakeholders\n\nPreferred Qualifications\n\n\u2022 An active Secret or Top Secret clearance\n\n\u2022 ServiceNow Certified Implementation Specialist (CIS-ITSM) or ITIL 4 Foundation certification\n\n\u2022 Experience running or supporting ServiceNow family upgrades\n\n\u2022 Experience with the ServiceNow Automated Test Framework (ATF), instance scans, or a release pipeline tool\n\n\u2022 Experience supporting federal civilian agency ServiceNow programs\n\n\u2022 Certified ScrumMaster (CSM) or similar Agile certification\n\n\u2022 A background in business analysis or requirements gathering on a ServiceNow implementation\n\nWhy Join LightFeather?\nAt LightFeather, you're not just taking a job\u2014you're joining a purpose-driven team that delivers innovative, mission-critical solutions to make a real difference. You'll work on diverse, meaningful projects that challenge and inspire you, alongside some of the best minds in the industry.\n\nLightFeather is an Equal Opportunity Employer. We consider all qualified applicants for employment without regard to race, color, religion, sex, pregnancy, sexual orientation, gender identity, national origin, age, disability, veteran status, genetic information, or any other status protected by applicable federal, state, or local law.",
       "category": "Platform Owner",
       "role_category": "Platform Owner",
+      "is_agency_lead": true,
+      "agency_badge": "C2C / Agency Contract",
+      "status": "active"
+    },
+    {
+      "id": "280493ed4b3c",
+      "title": "Senior ServiceNow Developer | Remote | Secret Clearance | Active",
+      "company": "Ares Enterprise",
+      "location": "",
+      "link": "https://www.ziprecruiter.com/c/ares-enterprise/Job/Senior-ServiceNow-Developer-%7C-Remote-%7C-Secret-Clearance-%7C-Active/-in-Hyattsville,MD?jid=96972d8a82ca6e0a",
+      "source": "JSearch",
+      "posted": "2026-12-17T00:00:00.000Z",
+      "salary": null,
+      "country": null,
+      "is_remote": true,
+      "description": "Ares Enterprise, LLC is seeking a highly skilled Senior ServiceNow Developer to support the U.S. Army Research Laboratory (ARL) in developing, enhancing, and modernizing enterprise applications on the ServiceNow platform.\n\nThe successful candidate will support ServiceNow implementations across Human Resources Service Delivery (HRSD), Strategic Portfolio Management (SPM), Workplace Service Delivery (WSD), and App Engine. This position requires strong hands-on development experience, advanced JavaScript proficiency, and the ability to design scalable, secure, and maintainable solutions within a Department of Defense (DoD) environment.\n\nKey Responsibilities\n\n\u2022 Design, develop, configure, and maintain enterprise applications and workflows on the ServiceNow platform.\n\n\u2022 Implement and enhance ServiceNow HRSD, including HR case management, Employee Center, employee workflows, and lifecycle events.\n\n\u2022 Develop SPM solutions supporting demand management, project management, portfolio management, and resource planning.\n\n\u2022 Configure WSD capabilities for workplace requests, reservations, space management, and workplace operations.\n\n\u2022 Design and develop custom scoped applications using App Engine, App Engine Studio, and ServiceNow Studio.\n\n\u2022 Develop client-side and server-side functionality using JavaScript, Business Rules, Client Scripts, Script Includes, UI Policies, and Glide APIs.\n\n\u2022 Build automated workflows and system integrations using Flow Designer, IntegrationHub, REST APIs, and other ServiceNow integration capabilities.\n\n\u2022 Collaborate with Government stakeholders, business analysts, architects, and technical teams to translate business requirements into technical solutions.\n\n\u2022 Apply ServiceNow development best practices, emphasizing out-of-the-box capabilities, maintainability, performance, and platform scalability.\n\n\u2022 Troubleshoot complex technical issues, perform root cause analysis, and implement corrective actions.\n\n\u2022 Develop and execute unit tests, integration tests, and Automated Test Framework (ATF) tests.\n\n\u2022 Support Agile development activities, including sprint planning, backlog refinement, code reviews, demonstrations, and releases.\n\n\u2022 Maintain technical documentation, solution designs, and application configuration records.\n\n\u2022 Ensure solutions comply with applicable DoD cybersecurity requirements and Government security policies.\n\n\u2022 Provide technical guidance and mentorship to junior developers.\n\nRequirements\n\nRequired Qualifications\n\n\u2022 Bachelor's degree in Computer Science, Information Technology, Software Engineering, or a related field, or equivalent professional experience.\n\n\u2022 Minimum 7 years of software development experience, including at least 5 years of hands-on ServiceNow development experience.\n\n\u2022 Strong development experience with ServiceNow App Engine and custom scoped applications.\n\n\u2022 Demonstrated hands-on implementation or development experience in at least two of the following ServiceNow modules:\n\n\u2022 Human Resources Service Delivery (HRSD)\n\n\u2022 Strategic Portfolio Management (SPM)\n\n\u2022 Workplace Service Delivery (WSD)\n\n\u2022 Advanced proficiency in JavaScript and ServiceNow scripting, including Business Rules, Client Scripts, Script Includes, UI Policies, and Glide APIs.\n\n\u2022 Experience with Flow Designer, IntegrationHub, App Engine Studio, and ServiceNow Studio.\n\n\u2022 Experience developing REST API integrations and integrating ServiceNow with external enterprise systems.\n\n\u2022 Strong knowledge of ServiceNow platform architecture, data models, role-based access controls, and application lifecycle management.\n\n\u2022 Experience with Agile/Scrum software development methodologies.\n\n\u2022 Strong troubleshooting, analytical, and technical documentation skills.\n\n\u2022 Excellent written and verbal communication skills.\n\n\u2022 Ability to work independently and collaborate effectively with distributed technical teams.\n\n\u2022 Must be able to obtain and maintain a U.S. Government Secret security clearance.\n\nPreferred Qualifications\n\n\u2022 CompTIA Security+ CE certification.\n\n\u2022 ServiceNow Certified System Administrator (CSA).\n\n\u2022 ServiceNow Certified Application Developer (CAD).\n\n\u2022 ServiceNow Certified Implementation Specialist (CIS) in HRSD, SPM, or other relevant ServiceNow modules.\n\n\u2022 Experience implementing ServiceNow HRSD, SPM, WSD, and App Engine in large enterprise environments.\n\n\u2022 Prior experience supporting the Department of Defense, U.S. Army, Army Research Laboratory, or other Federal Government agencies.\n\n\u2022 Familiarity with DoD Risk Management Framework (RMF), Authority to Operate (ATO), and cybersecurity compliance requirements.\n\n\u2022 Experience with ServiceNow Automated Test Framework (ATF), Employee Center, Performance Analytics, and Service Portal.\n\n\u2022 Experience supporting enterprise application modernization and legacy system migration initiatives.\n\n\u2022 Familiarity with ServiceNow ITSM, ITOM, CMDB, and platform integrations.",
+      "category": "Developer",
+      "role_category": "Developer",
+      "is_agency_lead": false,
+      "agency_badge": "",
+      "status": "active"
+    },
+    {
+      "id": "6b7c3919061d",
+      "title": "ServiceNow Developer",
+      "company": "ThinkTek",
+      "location": "Washington, US",
+      "link": "https://thinktekllc.isolvedhire.com/jobs/1924627",
+      "source": "JSearch",
+      "posted": "2026-12-17T00:00:00.000Z",
+      "salary": null,
+      "country": "US",
+      "is_remote": false,
+      "description": "ServiceNow Developer\n\nWho We Are\n\nThinkTek LLC is a certified SBA 8(a) and Service-Disabled Veteran-Owned Small Business (SDVOSB) providing program and project management, strategic planning, systems engineering, and IT operations support to federal government clients. We deliver innovative solutions that help our customers modernize operations, solve complex challenges, and achieve mission objectives.\n\nPosition Description\n\nThinkTek is seeking an experienced ServiceNow Developer to support platform implementation, configuration, customization, and continuous enhancement initiatives. The ideal candidate will have hands-on experience across multiple ServiceNow modules, with a particular emphasis on Human Resources Service Delivery (HRSD), as well as experience developing custom applications, automating workflows, and integrating data across enterprise systems.\n\nWorking as an embedded member of an Agile/Scrum team, the developer will collaborate with technical teams, business stakeholders, and platform administrators to deliver secure, scalable, and maintainable ServiceNow solutions.\n\nResponsibilities\n\n\u2022\nConfigure, develop, and support ServiceNow modules, including HRSD, ITSM, IRM, and SecOps, with priority given to HRSD experience.\n\n\u2022\nSupport Incident Management and the development, customization, and maintenance of custom ServiceNow applications.\n\n\u2022\nConfigure and maintain Governance, Risk, and Compliance (GRC) capabilities.\n\n\u2022\nDevelop and maintain integrations between ServiceNow and existing enterprise data sources using APIs and static data files.\n\n\u2022\nConfigure role-based access controls (RBAC) based on client requirements, including ServiceNow user roles, groups, and permissions.\n\n\u2022\nDevelop custom scripts and automate business processes through ServiceNow Flow Designer and workflow configuration.\n\n\u2022\nPerform platform configuration and customization to support business requirements and operational workflows.\n\n\u2022\nDevelop and execute functional testing scripts to validate platform functionality and enhancements.\n\n\u2022\nParticipate in code reviews and follow development best practices to ensure quality, security, and maintainability.\n\n\u2022\nCollaborate with business analysts, architects, administrators, and QA teams to translate requirements into technical solutions.\n\n\u2022\nParticipate in Agile/Scrum ceremonies, including sprint planning, daily stand-ups, backlog refinement, sprint reviews, and retrospectives.\n\n\u2022\nWork as an embedded member of the delivery team, supporting ongoing development, troubleshooting, and platform enhancements.\n\nRequired Qualifications\n\n\u2022\nBachelor's degree.\n\n\u2022\nMinimum of 4 years of hands-on experience supporting ServiceNow implementations or continuous enhancement environments.\n\n\u2022\nServiceNow Certified System Administrator (CSA).\n\n\u2022\nCompTIA Security+ certification required or ability to obtain within the first 30 days of joining the project team.\n\n\u2022\nExperience working with ServiceNow modules, including HRSD, ITSM, IRM, and/or SecOps, with strong preference for HRSD experience.\n\n\u2022\nExperience with ServiceNow configuration, development, scripting, and platform customization.\n\n\u2022\nWorking knowledge of Incident Management, GRC, data integrations, and role-based access controls.\n\n\u2022\nExperience working as an embedded team member within an active Agile/Scrum delivery team.\n\n\u2022\nFamiliarity with Agile development best practices, ceremonies, and code review processes.\n\n\u2022\nExperience with Agile project management tools such as Jira, ServiceNow Agile Development/SPM, or Azure DevOps.\n\n\u2022\nStrong analytical, troubleshooting, and problem-solving skills.\n\n\u2022\nAbility to collaborate effectively with technical and nontechnical stakeholders.\n\nPreferred Qualifications\n\n\u2022\nExperience developing custom ServiceNow applications and maintaining existing applications.\n\n\u2022\nExperience with custom scripting, Flow Designer, and workflow automation.\n\n\u2022\nExperience developing functional testing scripts.\n\n\u2022\nSAFe Agilist or SAFe Practitioner certification.\n\n\u2022\nSecurity Clearance: Active Secret clearance.\n\nThe anticipated annual salary range for this position is $120,030 - $130,020. This range is a good-faith estimate and not a guarantee of compensation. Final compensation will be based on factors including experience, education, skills, geographic location, internal equity, market data, and applicable contract requirements, and may fall outside the posted range.\n\nThinkTek LLC is proud to be an Equal Opportunity Employer (EOE), making decisions without regard to race, color, religion, creed, sex, sexual orientation, gender identity, marital status, national origin, age, veteran status, disability, or any other protected class. ThinkTek offers medical, dental, and vision insurance to all full-time employees; PTO and a variety of other paid leave options are also available. You can read more about ThinkTek benefits at https://www.thinktekllc.com/careers/.",
+      "category": "Developer",
+      "role_category": "Developer",
+      "is_agency_lead": false,
+      "agency_badge": "",
+      "status": "active"
+    },
+    {
+      "id": "6b168aaaa7e4",
+      "title": "ServiceNow Developer Job at ManTech in Maryland",
+      "company": "ManTech",
+      "location": "US",
+      "link": "https://www.recruit.net/job/servicenow-developer-at-mantech-maryland-jobs/DF6D9A6AE9864262",
+      "source": "JSearch",
+      "posted": "2026-12-17T00:00:00.000Z",
+      "salary": null,
+      "country": "US",
+      "is_remote": false,
+      "description": "ServiceNow DeveloperElevate your career with MANTECH International Corporation!\nJoin a dynamic team dedicated to national security through cutting-edge technology.\nSince 1968, MANTECH has led in delivering advanced solutions to government intelligence, the Department of Defense, and Federal Civilian sectors.\nDive into innovation in Digital Transformation, Cybersecurity, IT, Data Analytics and Software Development.\nYour journey to impactful work and rapid growth starts now\u2014be extraordinary at MANTECH!MANTECH seeks a motivated, career and customer-oriented ServiceNow Developer to join our team on site in Fort Meade, MD.The ServiceNow Developer will leverage their strong technical background and knowledge to support the analysis, design, implementation, testing, and deployment of enterprise ServiceNow capabilities.\nIn this role, you will configure core ServiceNow components, build customized platform solutions, and ensure mission systems remain secure, reliable, and compliant with federal standards.Responsibilities include but are not limited to:Designing, developing, and deploying ServiceNow solutions across SPM, ITSM, ITOM, CMDB, and scoped application integrations utilizing best-practice coding standardsAnalyzing requirements, user stories, and wireframes to deliver scalable, high-performing technical solutionsDeveloping workflows, business rules, UI policies, and automated processes utilizing Flow Designer and IntegrationHubPerforming code reviews, defining enterprise development standards, and enforcing platform security best practicesTroubleshooting and resolving platform issues while executing upgrades, patching, and new module deployments to maintain system reliability and performanceCreating comprehensive technical documentation while providing training and guidance to organizational stakeholdersEnsuring compliance with RMF, FedRAMP, and mandatory federal security frameworks while actively supporting the software accreditation processMinimum Qualifications:7+ years of professional work experience5+ years progressively responsible experience specializing in ServiceNow developmentHands-on experience in JavaScript, Glide APIs, and ServiceNow Studio, with significant expertise across ITSM, ITOM, CMDB, Flow Designer, and IntegrationHubEstablished track record working within Agile and Scrum software development methodologiesProven ability supporting the Risk Management Framework (RMF) and federal software accreditation processesPreferred Qualifications:Active ServiceNow Certified Application Developer (CAD) and/or Certified System Administrator (CSA) certificationServiceNow Certified Implementation Specialist in IT Service Management (CIS-ITSM) and/or Strategic Portfolio Management (CIS-SPM)Motivated self-starter with exceptional interpersonal skills and the ability to collaborate effectively across remote teamsPrior experience supporting federal agencies or defense programsClearance Requirements:Must be a U.S.\nCitizen and currently hold an active TS/SCI w/Polygraph security clearancePhysical Requirements:Must be able to remain in a stationary position 50% of the time.Needs to occasionally move about inside the office to access file cabinets, office machinery, etc.Frequently communicates with co-workers, management, and customers, which may involve delivering presentations, and must be able to exchange accurate information in these situations.The projected compensation range for this position is $141,500.00-$236,000.00.\nThere are differentiating factors that can impact a final salary/hourly rate, including, but not limited to, Contract Wage Determination, relevant work experience, skills and competencies that align to the specified role, geographic location (For Remote Opportunities), education and certifications as well as Federal Government Contract Labor categories.\nIn addition, MANTECH invests in its employees beyond just compensation.\nMANTECH's benefits offerings include, dependent upon position, Health Insurance, Life Insurance, Paid Time Off, Holiday Pay, short-term and long-term Disability, Retirement and Savings, Learning and Development opportunities, wellness programs as well as other optional benefit elections.\nMANTECH considers all qualified applicants for employment without regard to disability or veteran status or any other status protected under any federal, state, or local law or regulation.\nIf you need a reasonable accommodation to apply for a position with MANTECH, please email us at and provide your name and contact information.",
+      "category": "Developer",
+      "role_category": "Developer",
+      "is_agency_lead": true,
+      "agency_badge": "C2C / Agency Contract",
+      "status": "active"
+    },
+    {
+      "id": "e79f1af3bcf2",
+      "title": "ServiceNow Consultant - Remote (m/w/d)",
+      "company": "WATI",
+      "location": "Annapolis, US",
+      "link": "https://bebee.com/us/jobs/servicenow-consultant-remote-wati-annapolis-md--jooble--2856865540537416139",
+      "source": "JSearch",
+      "posted": "2026-12-17T00:00:00.000Z",
+      "salary": null,
+      "country": "US",
+      "is_remote": true,
+      "description": "ServiceNow Developer\n\nAnnapolis, MD\n\n12+ months\n\nMandatory Qualifications\n\nAt least eight (8) years of hands-on experience in ServiceNow solutions design, architecture, and development.\n\nITSM and ITIL concepts and framework and providing expertise to guide ITSM and ITIL implementations.\n\nServiceNow application development skills for ServiceNow Service Portal Implementations and Service Catalog Workflows, Client-Side and Server-Side Scripting (Ex.\n\nCatalog Client\n\nScript, Business Rules, Script Actions, etc.), Client & Server API\u2019s development, HTML/XML/CSS/AJAX/REST/SOAP development concepts and implementations, and transformation MAP, Scheduler, Connection with other databases/instances, and Web Services.\n\nAbility to synthesize salutation design information, architectural principles, available technologies, third-party products, and industry standards to formulate a system architecture that meets client requirements and can be delivered within the desired timeframe.\n\nFamiliarity with Agile development processes for design, implementation, testing, and transition to production.\n\nAbility to interface with team members at all levels, including business operations, finance, technology, and management.\n\nExcellent written and verbal communication skills.\n\nResponsibilities\n\nProvide design, planning, implementation, and development support in ITOM, ITSM, CSM, and ITBM Tools to delivery program teams.\n\nProvide hands-on development to ensure deadlines and deliverables are met.\n\nEstablish and maintain productive working relationships with court business units and leverage these relationships to the best advantage of ITSM in supporting client requirements.\n\nReview, analyze, and design solutions for the Service Catalog, ESS and Service Requests.\n\nEnsure that all architectural artifacts and deliverables areas are developed to the highest quality standards.\n\nProvide technical leadership and effectively communicate with all levels of management.\n\nIdentify opportunities for asset reuse that reduces overall solution cost and development time.\n\nCollaborate with business development team to identify customer needs and new business opportunities.\n\nSupport Organizational Change Management and Continual Service Improvement initiatives with an emphasis on automation and scripting.\n\nDevelop automation scripts for efficient deployment and operation of ServiceNow using a variety of scripting and programming languages.\n\nMaintain technical expertise relevant to industry standards such as ITIL v4 and best practices of ServiceNow.\n\nEvaluate new ServiceNow technologies to enhance capabilities of cloud-based and virtualized services.\n\nEnsure the logical and systematic conversion of product requirements into system solutions that acknowledge technical, schedule, and cost constraints.\n\nDevelop creative technical solutions to complex problems.\n\nGuide the successful completion of projects.\n\nPerform work based on JIS Standard Process Document.\n\nExercise judgment in methods, techniques, and evaluation criteria for obtaining results. Submit the following reports in a JIS prescribed format:\n\na. A weekly report communicating project progress and status b. Weekly time reporting on JIS provided forms c. Any additional reports as assigned by the supervising manager\n\nEducation: Bachelor\u2019s Degree in information technology.\n\nCertification: One (1) or more than one (1) of the following certifications:\n\nCertified ServiceNow Applications Developer.\n\nCertified ServiceNow Implementation Specialist.\n\nCertified ServiceNow Systems Administrator.",
+      "category": "Consultant",
+      "role_category": "Consultant",
+      "is_agency_lead": false,
+      "agency_badge": "",
+      "status": "active"
+    },
+    {
+      "id": "90f79da006cc",
+      "title": "ServiceNow CMDB/Discovery SpecialistWashington, DC",
+      "company": "Protos IT",
+      "location": "Mt Rainier, US",
+      "link": "https://www.adzuna.com/details/6010299501",
+      "source": "JSearch",
+      "posted": "2026-12-17T00:00:00.000Z",
+      "salary": null,
+      "country": "US",
+      "is_remote": false,
+      "description": "Title: ServiceNow CMDB/Discovery Specialist\nLocation: Washington, DC\nDuration: 6 months..\nsecurity clearance: Public Trust\n\nseeking a highly skilled and experienced ServiceNow CMDB (Configuration Management Database) Specialist for a temporary 6-month position. The ideal candidate will be responsible for managing, maintaining, and optimizing the CMDB within the ServiceNow platform. This role requires expertise in ServiceNow Discovery, CMDB & CSDM, network fundamentals, operating systems, computer environments, and scripting/programming. The candidate will ensure accurate and reliable configuration data is available to support business operations during this critical project period.\n\nKey Responsibilities:\nCMDB Management:\nImplement, configure, and maintain the ServiceNow CMDB to ensure data accuracy and integrity with design guidance and collaboration with the infrastructure operations team and the ServiceNow tool owner.\nDevelop and enforce CMDB policies, business rules, standards, and procedures.\nPerform regular audits and reconciliation of CMDB data to ensure compliance with organizational standards.\nEnsure that the CMDB is married to the Asset module correctly and stays in sync.\nEnsure that the Incident Module and the Change Module are able to accurately use the CMDB.\nServiceNow Discovery:\nSet up discovery schedules, probes, and sensors.\nSuggest and reconcile best-use data sources for discovery.\nConfigure and manage mid-servers and credentials in ServiceNow.\nUnderstand discovery patterns and create new patterns as needed.\nCMDB & CSDM:\nManage CI classes and create relationships within the CMDB.\nUnderstand the structure of the CMDB and its alignment with the Common Services Data Model (CSDM).\nSuggest and develop automated processes to remove/retire stale CMDB data and relationships.\nNetwork Fundamentals:\nApply knowledge of IP addresses, protocols, firewalls, and ports to support CMDB and discovery processes.\nOperating Systems & Compute Environments:\nUnderstand Windows/Linux administration and common services like DNS, DHCP, and Active Directory (AD) and how these services interoperate within the ServiceNow environment.\nManage service accounts, SNMP credentials, and ensure secure access to system infrastructure.\nScripting & Programming:\nUtilize basic scripting knowledge in PowerShell, JavaScript, or Python to automate processes and enhance CMDB functionality.\nStakeholder Collaboration:\nWork closely with IT teams, business units, and external vendors to ensure CMDB supports organizational goals.\nProvide training and guidance to stakeholders on CMDB processes and best practices.\nReporting and Analytics:\nDevelop and maintain dashboards and reports to provide insights into CMDB data.\nMonitor CMDB performance and provide recommendations for improvement.\nConfigure and maintain the CMDB Health Dashboard.\n\nRequired Qualifications:\nEducation:\nBachelor\u2019s degree in Computer Science, Information Technology, or a related field.\nAlternate: ServiceNow and related certifications and 7+ years experience using ServiceNow\nExperience:\nMinimum 7+ years of experience working with ServiceNow development and CMDB.\nProven experience in ITSM processes, including Incident, Problem, Change, CMDB, and Asset Management.\nHands-on experience with ServiceNow Discovery, Service Mapping, and integrations.\nSkills:\nServiceNow Discovery: Setting up schedules, probes, and sensors; mid-server configuration; managing credentials; understanding discovery patterns and creating them.\nServiceNow CMDB & CSDM: CI classes and creating relationships; understanding the structure of the CMDB and its relation to the Common Services Data Model.\nNetwork Fundamentals: Understanding of IP addresses, protocols, firewalls, and ports.\nOperating Systems & Compute Environments: Windows/Linux administration; common services like DNS, DHCP, AD; ability to work with service accounts.\nScripting & Programming: Basic knowledge of scripting in PowerShell, JavaScript, or Python.\nStrong knowledge of ServiceNow platform capabilities and CMDB architecture.\nExcellent analytical and problem-solving skills.\nStrong communication and collaboration skills.\n\nCertifications:\nServiceNow Certified System Administrator (CSA) required.\nServiceNow Certified Implementation Specialist \u2013 Data Foundations (DF) preferred.\n\nPreferred Qualifications:\nExperience with ITIL frameworks and processes.\nFamiliarity with cloud infrastructure and hybrid environments.\nKnowledge of data governance and compliance standards.\nKnowledge or experience with ManageEngine OpManager, Microsoft SCCM, or other data integration sources.",
+      "category": "Administrator",
+      "role_category": "Administrator",
       "is_agency_lead": true,
       "agency_badge": "C2C / Agency Contract",
       "status": "active"
@@ -399,24 +543,6 @@
       "status": "active"
     },
     {
-      "id": "1d35f04d2879",
-      "title": "Senior ServiceNow Platform Architect | Secret Clearance",
-      "company": "Ares Enterprise",
-      "location": "Adelphi, US",
-      "link": "https://us.trabajo.org/job-2439-2f7da344cfcc973f919ea6c39f3b7d7d",
-      "source": "JSearch",
-      "posted": "2026-12-14T00:00:00.000Z",
-      "salary": null,
-      "country": "US",
-      "is_remote": false,
-      "description": "Ares Enterprise, LLC is seeking a Senior ServiceNow Developer to support the U.S. Army Research Laboratory in developing, enhancing, and modernizing enterprise applications. The role covers HRSD, SPM, WSD, and App Engine, with hands-on development of scalable solutions in a Department of Defense environment.\n\nA relevant bachelor's degree or equivalent experience is required, as is the ability to obtain and maintain a U.S. Government Secret security clearance.\nJ-18808-Ljbffr",
-      "category": "Developer",
-      "role_category": "Developer",
-      "is_agency_lead": false,
-      "agency_badge": "",
-      "status": "active"
-    },
-    {
       "id": "39003524eb03",
       "title": "ServiceNow Architect (AI + CSDM + Automation)",
       "company": "Govcio LLC",
@@ -466,6 +592,24 @@
       "description": "EY seeks a Senior ServiceNow Consultant to lead ITOM/CMDB transformations across client projects. You will gather requirements, design UI components, and deliver compliant solutions while mentoring a cross\u2011functional team and coordinating with offshore resources.\n\nYou will drive process and technology transformation, advise on CMDB/ITOM/ITSM integration, and lead workshops to shape strategic roadmaps. A mix of client-facing leadership and hands-on delivery is expected.\n\nQualifications\n\u2022 Bachelor's degree in Computer Science, Information Systems Management, Engineering or similar.\n\u2022 2\u20134 years of ServiceNow ITOM/CMDB project experience.\n\u2022 ServiceNow CSA or CAD certification.\n\u2022 2 of the following ServiceNow certifications: Data Foundations, Discovery, Event Management, Service Mapping.\n\u2022 3+ years of Big 4 or equivalent consulting experience.\n\nResponsibilities\n\u2022 Lead ServiceNow ITOM/CMDB projects and solution delivery.\n\u2022 Collaborate with clients to gather requirements and design UI/UX.\n\u2022 Mentor a 3\u20135 person multi-disciplinary team including offshore resources.\n\u2022 Provide guidance for ITOM/CMDB process implementations.\n\u2022 Lead client workshops and manage waterfall/Agile delivery, budgets, risks.",
       "category": "Consultant",
       "role_category": "Consultant",
+      "is_agency_lead": false,
+      "agency_badge": "",
+      "status": "active"
+    },
+    {
+      "id": "1d35f04d2879",
+      "title": "Senior ServiceNow Platform Architect | Secret Clearance",
+      "company": "Ares Enterprise",
+      "location": "Adelphi, US",
+      "link": "https://us.trabajo.org/job-2439-2f7da344cfcc973f919ea6c39f3b7d7d",
+      "source": "JSearch",
+      "posted": "2026-12-13T00:00:00.000Z",
+      "salary": null,
+      "country": "US",
+      "is_remote": false,
+      "description": "Ares Enterprise, LLC is seeking a Senior ServiceNow Developer to support the U.S. Army Research Laboratory in developing, enhancing, and modernizing enterprise applications. The role covers HRSD, SPM, WSD, and App Engine, with hands-on development of scalable solutions in a Department of Defense environment.\n\nA relevant bachelor's degree or equivalent experience is required, as is the ability to obtain and maintain a U.S. Government Secret security clearance.\nJ-18808-Ljbffr",
+      "category": "Developer",
+      "role_category": "Developer",
       "is_agency_lead": false,
       "agency_badge": "",
       "status": "active"
@@ -612,6 +756,24 @@
       "role_category": "Developer",
       "is_agency_lead": false,
       "agency_badge": "",
+      "status": "active"
+    },
+    {
+      "id": "260345d3b79d",
+      "title": "ServiceNow Consultant - Remote (m/w/d)",
+      "company": "Accenture Federal Services",
+      "location": "Suitland-Silver Hill, US",
+      "link": "https://bebee.com/us/jobs/servicenow-consultant-remote-accenture-federal-services-suitland-md--jooble--7914238373303180726",
+      "source": "JSearch",
+      "posted": "2026-12-13T00:00:00.000Z",
+      "salary": null,
+      "country": "US",
+      "is_remote": true,
+      "description": "Accenture Federal Services\n\nAt Accenture Federal Services, nothing matters more than helping the US federal government make the nation stronger and safer and life better for people. Our 13,000+ people are united in a shared purpose to pursue the limitless potential of technology and ingenuity for clients across defense, national security, public safety, civilian, and military health organizations.\n\nJoin Accenture Federal\n\nServices, a technology company within global Accenture. Recognized as a Glassdoor Top 100 Best Place to Work, we offer a collaborative and caring community where you feel like you belong and are empowered to grow, learn and thrive through hands-on experience, certifications, industry training and more. As the top-ranked ServiceNow solution provider, we offer federal agencies the deepest capabilities, resources, and experience for their projects.\n\nJoin our team as a developer implementing ServiceNow for a large federal agency. Work on a team responsible for the implementation and configuration of multiple modules and capabilities, specifically within the IT Service Management suite of applications.\n\nDevelops the application including configuration, report development and data migration, where applicable\n\nCarries out unit-testing and defect resolution\n\nCollaborates with internal stakeholders and team members to build solutions in ServiceNow that support business requirements\n\n5 years of experience with ServiceNow development or administrator experience\n\n~ Bonus Points If You Have:\n\nServiceNow Certified System Administrator certification (CSA)\n\nCustom application development experience\n\nBachelor's degree\n\nSecurity Clearance\n\n~ As required by local law, Accenture Federal Services provides reasonable ranges of compensation for hired roles based on labor costs in the states of California, Colorado, Connecticut, Hawaii, Illinois, Maine, Maryland, Massachusetts, Minnesota, New Jersey, New York, Ohio, Vermont, Virginia, Washington, and the District of Columbia.\n\nCompensation for roles at Accenture Federal Services varies depending on a wide array of factors, including but not limited to office location, role, skill set, and level of experience. We accept applications on an on-going basis and there is no fixed deadline to apply.\n\nWhat We Believe As a company wholly dedicated to serving the US federal government, we bring together the best talent to help reinvent how federal agencies operate and deliver greater value for their mission and the American people. All employment decisions shall be made without regard to age, race, creed, color, religion, sex, national origin, ancestry, disability status, veteran status, sexual orientation, gender identity or expression, genetic information, marital status, citizenship status or any other basis as protected by federal, state, or local law. Our rich diversity makes us more innovative, more competitive, and more creative, which helps us better serve our clients and our communities.\n\nFor details, view a copy of the Accenture Federal Services Equal Opportunity Policy Statement. Additionally, as an Affirmative Action Employer for Veterans and Individuals with Disabilities, Accenture Federal Services is committed to providing veteran employment opportunities to our service men and women.\n\nRequesting An Accommodation Accenture Federal Services is committed to providing equal employment opportunities for persons with disabilities or religious observances, including reasonable accommodation when needed. If you are being considered for employment opportunities with Accenture Federal Services and need an accommodation for a disability or religious observance during the interview process or for the job you are interviewing for, please speak with your recruiter.\n\nOther Employment Statements Applicants for employment in the US must have work authorization that does not now or in the future require sponsorship of a visa for employment authorization in the United States. Additionally, employees who have access to the compensation information of other employees or applicants as a part of their essential job functions cannot disclose the pay of other employees or applicants to individuals who do not otherwise have access to compensation information, unless the disclosure is (a) in response to a formal complaint or charge, (b) in furtherance of an investigation, proceeding, hearing, or action, including an investigation conducted by the employer, or (c) consistent with the Company's legal duty to furnish information. If you are a California resident, live in or plan to work from Los Angeles County upon being hired for this position, please click here for additional important information.",
+      "category": "Consultant",
+      "role_category": "Consultant",
+      "is_agency_lead": true,
+      "agency_badge": "C2C / Agency Contract",
       "status": "active"
     },
     {
@@ -1368,24 +1530,6 @@
       "role_category": "Platform Owner",
       "is_agency_lead": true,
       "agency_badge": "C2C / Agency Contract",
-      "status": "active"
-    },
-    {
-      "id": "280493ed4b3c",
-      "title": "Senior ServiceNow Developer | Remote | Secret Clearance | Active",
-      "company": "Ares Enterprise",
-      "location": "",
-      "link": "https://www.ziprecruiter.com/c/ares-enterprise/Job/Senior-ServiceNow-Developer-%7C-Remote-%7C-Secret-Clearance-%7C-Active/-in-Hyattsville,MD?jid=96972d8a82ca6e0a",
-      "source": "JSearch",
-      "posted": "2026-12-09T00:00:00.000Z",
-      "salary": null,
-      "country": null,
-      "is_remote": true,
-      "description": "Ares Enterprise, LLC is seeking a highly skilled Senior ServiceNow Developer to support the U.S. Army Research Laboratory (ARL) in developing, enhancing, and modernizing enterprise applications on the ServiceNow platform.\n\nThe successful candidate will support ServiceNow implementations across Human Resources Service Delivery (HRSD), Strategic Portfolio Management (SPM), Workplace Service Delivery (WSD), and App Engine. This position requires strong hands-on development experience, advanced JavaScript proficiency, and the ability to design scalable, secure, and maintainable solutions within a Department of Defense (DoD) environment.\n\nKey Responsibilities\n\n\u2022 Design, develop, configure, and maintain enterprise applications and workflows on the ServiceNow platform.\n\n\u2022 Implement and enhance ServiceNow HRSD, including HR case management, Employee Center, employee workflows, and lifecycle events.\n\n\u2022 Develop SPM solutions supporting demand management, project management, portfolio management, and resource planning.\n\n\u2022 Configure WSD capabilities for workplace requests, reservations, space management, and workplace operations.\n\n\u2022 Design and develop custom scoped applications using App Engine, App Engine Studio, and ServiceNow Studio.\n\n\u2022 Develop client-side and server-side functionality using JavaScript, Business Rules, Client Scripts, Script Includes, UI Policies, and Glide APIs.\n\n\u2022 Build automated workflows and system integrations using Flow Designer, IntegrationHub, REST APIs, and other ServiceNow integration capabilities.\n\n\u2022 Collaborate with Government stakeholders, business analysts, architects, and technical teams to translate business requirements into technical solutions.\n\n\u2022 Apply ServiceNow development best practices, emphasizing out-of-the-box capabilities, maintainability, performance, and platform scalability.\n\n\u2022 Troubleshoot complex technical issues, perform root cause analysis, and implement corrective actions.\n\n\u2022 Develop and execute unit tests, integration tests, and Automated Test Framework (ATF) tests.\n\n\u2022 Support Agile development activities, including sprint planning, backlog refinement, code reviews, demonstrations, and releases.\n\n\u2022 Maintain technical documentation, solution designs, and application configuration records.\n\n\u2022 Ensure solutions comply with applicable DoD cybersecurity requirements and Government security policies.\n\n\u2022 Provide technical guidance and mentorship to junior developers.\n\nRequirements\n\nRequired Qualifications\n\n\u2022 Bachelor's degree in Computer Science, Information Technology, Software Engineering, or a related field, or equivalent professional experience.\n\n\u2022 Minimum 7 years of software development experience, including at least 5 years of hands-on ServiceNow development experience.\n\n\u2022 Strong development experience with ServiceNow App Engine and custom scoped applications.\n\n\u2022 Demonstrated hands-on implementation or development experience in at least two of the following ServiceNow modules:\n\n\u2022 Human Resources Service Delivery (HRSD)\n\n\u2022 Strategic Portfolio Management (SPM)\n\n\u2022 Workplace Service Delivery (WSD)\n\n\u2022 Advanced proficiency in JavaScript and ServiceNow scripting, including Business Rules, Client Scripts, Script Includes, UI Policies, and Glide APIs.\n\n\u2022 Experience with Flow Designer, IntegrationHub, App Engine Studio, and ServiceNow Studio.\n\n\u2022 Experience developing REST API integrations and integrating ServiceNow with external enterprise systems.\n\n\u2022 Strong knowledge of ServiceNow platform architecture, data models, role-based access controls, and application lifecycle management.\n\n\u2022 Experience with Agile/Scrum software development methodologies.\n\n\u2022 Strong troubleshooting, analytical, and technical documentation skills.\n\n\u2022 Excellent written and verbal communication skills.\n\n\u2022 Ability to work independently and collaborate effectively with distributed technical teams.\n\n\u2022 Must be able to obtain and maintain a U.S. Government Secret security clearance.\n\nPreferred Qualifications\n\n\u2022 CompTIA Security+ CE certification.\n\n\u2022 ServiceNow Certified System Administrator (CSA).\n\n\u2022 ServiceNow Certified Application Developer (CAD).\n\n\u2022 ServiceNow Certified Implementation Specialist (CIS) in HRSD, SPM, or other relevant ServiceNow modules.\n\n\u2022 Experience implementing ServiceNow HRSD, SPM, WSD, and App Engine in large enterprise environments.\n\n\u2022 Prior experience supporting the Department of Defense, U.S. Army, Army Research Laboratory, or other Federal Government agencies.\n\n\u2022 Familiarity with DoD Risk Management Framework (RMF), Authority to Operate (ATO), and cybersecurity compliance requirements.\n\n\u2022 Experience with ServiceNow Automated Test Framework (ATF), Employee Center, Performance Analytics, and Service Portal.\n\n\u2022 Experience supporting enterprise application modernization and legacy system migration initiatives.\n\n\u2022 Familiarity with ServiceNow ITSM, ITOM, CMDB, and platform integrations.",
-      "category": "Developer",
-      "role_category": "Developer",
-      "is_agency_lead": false,
-      "agency_badge": "",
       "status": "active"
     },
     {
@@ -3348,7 +3492,7 @@
       "role_category": "Administrator",
       "is_agency_lead": false,
       "agency_badge": "",
-      "status": "active"
+      "status": "archived"
     },
     {
       "id": "522ba504d6b5",
@@ -3366,7 +3510,7 @@
       "role_category": "Developer",
       "is_agency_lead": true,
       "agency_badge": "C2C / Agency Contract",
-      "status": "active"
+      "status": "archived"
     },
     {
       "id": "3aeb5b1b2acc",
@@ -3384,7 +3528,7 @@
       "role_category": "Developer",
       "is_agency_lead": false,
       "agency_badge": "",
-      "status": "active"
+      "status": "archived"
     },
     {
       "id": "c21c6448329d",
@@ -3402,7 +3546,7 @@
       "role_category": "Developer",
       "is_agency_lead": false,
       "agency_badge": "",
-      "status": "active"
+      "status": "archived"
     },
     {
       "id": "5b3d23a879b3",
@@ -3420,7 +3564,7 @@
       "role_category": "Administrator",
       "is_agency_lead": false,
       "agency_badge": "",
-      "status": "active"
+      "status": "archived"
     },
     {
       "id": "a60ef2588293",
@@ -3438,7 +3582,7 @@
       "role_category": "Developer",
       "is_agency_lead": true,
       "agency_badge": "C2C / Agency Contract",
-      "status": "active"
+      "status": "archived"
     },
     {
       "id": "2aa98371b664",
@@ -3456,7 +3600,7 @@
       "role_category": "Developer",
       "is_agency_lead": false,
       "agency_badge": "",
-      "status": "active"
+      "status": "archived"
     },
     {
       "id": "49927c695075",
@@ -3474,7 +3618,7 @@
       "role_category": "Developer",
       "is_agency_lead": false,
       "agency_badge": "",
-      "status": "active"
+      "status": "archived"
     },
     {
       "id": "d3fc139b6d21",
@@ -3492,7 +3636,7 @@
       "role_category": "Consultant",
       "is_agency_lead": false,
       "agency_badge": "",
-      "status": "active"
+      "status": "archived"
     },
     {
       "id": "df0ca4ce65de",
