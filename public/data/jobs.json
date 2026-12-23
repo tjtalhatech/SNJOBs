@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T15:30:52.564525Z",
+  "updated_at": "2026-12-23T23:56:10.802751Z",
   "count": 1860,
   "jobs": [
     {
@@ -3258,7 +3258,7 @@
       "role_category": "Developer",
       "is_agency_lead": false,
       "agency_badge": "",
-      "status": "active"
+      "status": "archived"
     },
     {
       "id": "6ea8c30ef921",
