@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T15:34:40.341591Z",
+  "updated_at": "2026-12-23T00:08:33.826116Z",
   "count": 1845,
   "jobs": [
     {
@@ -3006,7 +3006,7 @@
       "role_category": "Developer",
       "is_agency_lead": true,
       "agency_badge": "C2C / Agency Contract",
-      "status": "active"
+      "status": "archived"
     },
     {
       "id": "553b80bd4483",
@@ -3024,7 +3024,7 @@
       "role_category": "Developer",
       "is_agency_lead": false,
       "agency_badge": "",
-      "status": "active"
+      "status": "archived"
     },
     {
       "id": "80876f64d9cc",
@@ -3042,7 +3042,7 @@
       "role_category": "Developer",
       "is_agency_lead": false,
       "agency_badge": "",
-      "status": "active"
+      "status": "archived"
     },
     {
       "id": "b1a8e80e67f3",
@@ -3060,7 +3060,7 @@
       "role_category": "Platform Owner",
       "is_agency_lead": true,
       "agency_badge": "C2C / Agency Contract",
-      "status": "active"
+      "status": "archived"
     },
     {
       "id": "242ab7410a26",
@@ -3078,7 +3078,7 @@
       "role_category": "Developer",
       "is_agency_lead": true,
       "agency_badge": "C2C / Agency Contract",
-      "status": "active"
+      "status": "archived"
     },
     {
       "id": "7da8aba8aebc",
@@ -3096,7 +3096,7 @@
       "role_category": "Developer",
       "is_agency_lead": false,
       "agency_badge": "",
-      "status": "active"
+      "status": "archived"
     },
     {
       "id": "1f172b23d525",
@@ -3114,7 +3114,7 @@
       "role_category": "Developer",
       "is_agency_lead": false,
       "agency_badge": "",
-      "status": "active"
+      "status": "archived"
     },
     {
       "id": "30e6c408b290",
@@ -3132,7 +3132,7 @@
       "role_category": "Developer",
       "is_agency_lead": false,
       "agency_badge": "",
-      "status": "active"
+      "status": "archived"
     },
     {
       "id": "48329cafedb4",
@@ -3150,7 +3150,7 @@
       "role_category": "Developer",
       "is_agency_lead": false,
       "agency_badge": "",
-      "status": "active"
+      "status": "archived"
     },
     {
       "id": "b491ae1445ee",
@@ -3168,7 +3168,7 @@
       "role_category": "Developer",
       "is_agency_lead": true,
       "agency_badge": "C2C / Agency Contract",
-      "status": "active"
+      "status": "archived"
     },
     {
       "id": "46c9f0ab37e6",
